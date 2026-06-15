@@ -1,0 +1,101 @@
+﻿
+-                    <img src="./data/verif_intensite.heic" alt="Intensit├® LED"
++                    <img src="./data/verif_intensite.jpg" alt="Intensit├® LED"
+-                    <img src="./data/verif_dimension_2.heic" alt="Dimension"
++                    <img src="./data/verif_dimension_2.jpg" alt="Dimension"
+-                    <img src="./data/verif_dimension.heic" alt="Dimension"
++                    <img src="./data/verif_dimension.jpg" alt="Dimension"
+-                    <img src="./data/test_sous_tension.heic" alt="Sous tension"
++                    <img src="./data/test_sous_tension.jpg" alt="Sous tension"
+-                    <img src="./data/v├®rifactaion intensit├® led.HEIC" alt="Intensit├® LED"
++                    <img src="./data/verif_intensite.heic" alt="Intensit├® LED"
+-                    <img src="./data/v├®rification dimension 2.HEIC" alt="Dimension"
++                    <img src="./data/verif_dimension_2.heic" alt="Dimension"
+-                    <img src="./data/verification dimension.HEIC" alt="Dimension"
++                    <img src="./data/verif_dimension.heic" alt="Dimension"
+-                    <img src="./data/test sous tension.HEIC" alt="Sous tension"
++                    <img src="./data/test_sous_tension.heic" alt="Sous tension"
+                     <img 
+src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2000&auto=format&fit=crop"
+                     <img 
+src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2000&auto=format&fit=crop"
+                     <img src="https://i0.wp.com/tinkerfarm.net/wp-content/uploads/sumo_twobots.png?ssl=1"
+                     <img 
+src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
+                     <img 
+src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2000&auto=format&fit=crop"
+                     <img 
+src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2000&auto=format&fit=crop"
+                     <img 
+src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2000&auto=format&fit=crop"
+                     <img src="https://i0.wp.com/tinkerfarm.net/wp-content/uploads/sumo_twobots.png?ssl=1"
+                     <img 
+src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
+                     <img src="https://i.ibb.co/JRmm2sXX/Gemini-Generated-Image-ur39e6ur39e6ur39-cleanup.png"
+                     <img src="./data/pr├®santaion .png"
+                         <img 
+src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2000&auto=format&fit=crop"
+-                        <img src="./data/pp.png" alt="Marius Coudurier" class="w-full h-full object-cover grayscale 
+hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100">
++                        <img src="./data/photo.jpg" alt="Marius Coudurier" class="w-full h-full object-cover 
+object-center grayscale hover:grayscale-0 transition-all duration-700">
+                     <img src="https://i0.wp.com/tinkerfarm.net/wp-content/uploads/sumo_twobots.png?ssl=1"
+                     <img 
+src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
++                    <img src="https://i.ibb.co/JRmm2sXX/Gemini-Generated-Image-ur39e6ur39e6ur39-cleanup.png"
++                    <img src="./data/pr├®santaion .png"
+                         <img 
+src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2000&auto=format&fit=crop"
++                                <img src="https://img.youtube.com/vi/PjcDAuDPP6Q/maxresdefault.jpg" alt="Miniature 
+vid├®o" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
++                        <img src="https://i.ibb.co/JRmm2sXX/Gemini-Generated-Image-ur39e6ur39e6ur39-cleanup.png" 
+alt="Ambilight System" class="w-full h-auto object-cover group-hover:scale-105 transition-all duration-500">
++                        <img src="./data/pr├®santaion .png" alt="Google Home Upgrade" class="w-full h-auto 
+object-cover group-hover:scale-105 transition-all duration-500">
+-                        <img src="https://i.ibb.co/S73hHJvH/Gemini-Generated-Image-lnd0i4lnd0i4lnd0-cleanup.png"
+-                        <img src="https://i.ibb.co/JRmm2sXX/Gemini-Generated-Image-ur39e6ur39e6ur39-cleanup.png"
+-                    <img src="data/pp.png" alt="Marius Coudurier" class="w-full h-full object-cover grayscale 
+hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100">
++                        <img src="./data/pp.png" alt="Marius Coudurier" class="w-full h-full object-cover grayscale 
+hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100">
++                    <img 
+src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2000&auto=format&fit=crop"
++                        <img src="./data/affiche iss.png" alt="Affiche Mission Sophie" 
+                     <img src="https://i.ibb.co/1GMyHbjj/Capture-d-cran-2026-01-21-114741.png" alt="Simulation 1"
+                     <img src="https://i.ibb.co/qFp1jM8t/Capture-d-cran-2026-01-21-114903.png" alt="Simulation 2"
++                    <img src="./data/schema d_implantation du dessus.bmp" alt="Implantation Dessus"
++                    <img src="./data/schema d_implantation du dessous.bmp" alt="Implantation Dessous"
++                    <img src="./data/typon du dessus.bmp" alt="Typon Dessus"
++                    <img src="./data/typon du dessous.bmp" alt="Typon Dessous"
++                    <img src="./data/plan de per├ºage.bmp" alt="Plan per├ºage"
+-                    <img src="https://i.ibb.co/V0x0bqnH/IMG-20251214-WA0047.jpg" alt="Per├ºage"
++                    <img src="https://i.ibb.co/0p4wQTq8/IMG-20251214-WA0040.jpg" alt="Gravure"
+-                    <img src="https://i.ibb.co/0p4wQTq8/IMG-20251214-WA0040.jpg" alt="├ëtape de fabrication"
++                    <img src="./data/r├®alisations des trous de percage.jpg" alt="Per├ºage"
+-                    <img src="https://i.ibb.co/PZ70HcCT/IMG-20251214-WA0033.jpg" alt="Soudure"
++                    <img src="./data/Soudure des composants.jpg" alt="Soudure"
++                    <img src="./data/v├®rifactaion intensit├® led.HEIC" alt="Intensit├® LED"
++                    <img src="./data/v├®rification dimension 2.HEIC" alt="Dimension"
++                    <img src="./data/verification dimension.HEIC" alt="Dimension"
++                    <img src="./data/test sous tension.HEIC" alt="Sous tension"
++                    <img src="data/pp.png" alt="Marius Coudurier" class="w-full h-full object-cover grayscale 
+hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100">
++                    <img 
+src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2000&auto=format&fit=crop"
++                    <img 
+src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2000&auto=format&fit=crop"
++                    <img src="https://i0.wp.com/tinkerfarm.net/wp-content/uploads/sumo_twobots.png?ssl=1"
++                    <img 
+src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
++                        <img 
+src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2000&auto=format&fit=crop"
++                    <img src="https://i.ibb.co/1GMyHbjj/Capture-d-cran-2026-01-21-114741.png" alt="Simulation 1"
++                    <img src="https://i.ibb.co/qFp1jM8t/Capture-d-cran-2026-01-21-114903.png" alt="Simulation 2"
++                    <img src="https://i.ibb.co/zVSdbZdk/Capture-d-cran-2026-01-21-115932.png" alt="Insolation"
++                    <img src="https://i.ibb.co/V0x0bqnH/IMG-20251214-WA0047.jpg" alt="Per├ºage"
++                    <img src="https://i.ibb.co/0p4wQTq8/IMG-20251214-WA0040.jpg" alt="├ëtape de fabrication"
++                    <img src="https://i.ibb.co/PZ70HcCT/IMG-20251214-WA0033.jpg" alt="Soudure"
++                        <img src="https://i.ibb.co/S73hHJvH/Gemini-Generated-Image-lnd0i4lnd0i4lnd0-cleanup.png"
++                        <img src="https://i.ibb.co/JRmm2sXX/Gemini-Generated-Image-ur39e6ur39e6ur39-cleanup.png"
+
+

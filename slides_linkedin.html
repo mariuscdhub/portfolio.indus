@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Post LinkedIn - Marius Coudurier</title>
+    <!-- Typographie : Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Icônes -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Config Tailwind calquée sur le portfolio -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        bg: '#050505',
+                        surface: '#121212',
+                        border: '#2A2A2A',
+                        textMain: '#EDEDED',
+                        textMuted: '#A1A1AA'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            margin: 0;
+            padding: 0;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+            color: #EDEDED;
+        }
+
+        .slide {
+            width: 1080px;
+            height: 1080px;
+            position: relative;
+            overflow: hidden;
+            background-color: #050505;
+            box-sizing: border-box;
+            page-break-after: always;
+            display: flex;
+            flex-direction: column;
+            padding: 80px 80px;
+        }
+
+        /* Halos de lumière subtils du portfolio */
+        .glow-blue {
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, rgba(5,5,5,0) 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+        .glow-purple {
+            position: absolute;
+            bottom: -20%;
+            right: -10%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(168,85,247,0.1) 0%, rgba(5,5,5,0) 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .content {
+            z-index: 10;
+            position: relative;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 9999px;
+            font-size: 20px;
+            font-weight: 500;
+            color: #A1A1AA;
+            margin-bottom: 40px;
+        }
+
+        .page-number {
+            position: absolute;
+            bottom: 40px;
+            right: 80px;
+            font-size: 20px;
+            color: #A1A1AA;
+            font-weight: 500;
+            z-index: 20;
+        }
+
+        @page {
+            size: 1080px 1080px;
+            margin: 0;
+        }
+        
+        @media print {
+            html, body {
+                width: 1080px;
+                height: 1080px;
+            }
+            .slide {
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+        
+        @media screen {
+            body {
+                background-color: #111;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+                padding: 50px;
+            }
+            .slide {
+                box-shadow: 0 0 50px rgba(0,0,0,0.8);
+                transform-origin: top center;
+                transform: scale(0.7);
+                margin-bottom: -320px;
+                border: 1px solid #2A2A2A;
+                border-radius: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SLIDE 1 : COVER -->
+    <div class="slide">
+        <div class="glow-blue"></div>
+        <div class="glow-purple"></div>
+        
+        <div class="content justify-center items-center text-center">
+            <div class="flex items-center gap-12 mb-4 relative z-20 w-full max-w-5xl">
+                <!-- Photo Portrait à gauche -->
+                <div class="w-72 h-[420px] rounded-[40px] overflow-hidden border-2 border-border shadow-2xl flex-shrink-0">
+                     <img src="./data/photo.jpg" alt="Marius" class="w-full h-full object-cover object-[center_15%]">
+                </div>
+
+                <!-- Textes à droite -->
+                <div class="flex flex-col items-start text-left flex-grow">
+                    <div class="inline-flex items-center gap-3 px-5 py-2 bg-white/5 border border-border rounded-full text-textMuted text-lg font-medium mb-6">
+                        <span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+                        Étudiant en BUT GEII
+                    </div>
+                    
+                    <p class="text-3xl text-textMuted font-medium mb-2">Marius Coudurier</p>
+                    <h1 class="text-[75px] font-black text-white leading-[1.05] tracking-tight mb-8">
+                        RECHERCHE <br>
+                        <span class="text-blue-400">D'ALTERNANCE</span>
+                    </h1>
+
+                    <div class="bg-surface border border-border rounded-[30px] p-8 w-full relative overflow-hidden">
+                        <p class="text-[35px] font-semibold text-white leading-snug">
+                            Apprenti Chargé d'Affaires <span class="text-textMuted text-3xl font-light">/</span> <br>
+                            Technico-Commercial <br>
+                            <span class="text-textMuted text-2xl font-normal">dans le secteur de l'</span>Automatisme
+                        </p>
+                        <div class="mt-6 flex gap-4">
+                            <span class="px-5 py-2 bg-white/5 rounded-full text-lg text-textMuted border border-white/5">3 ans</span>
+                            <span class="px-5 py-2 bg-white/5 rounded-full text-lg text-textMuted border border-white/5">Septembre 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 flex items-center justify-center gap-4 text-textMuted text-xl">
+                Glissez pour découvrir mon profil <i data-lucide="arrow-right" class="w-6 h-6"></i>
+            </div>
+        </div>
+        <div class="page-number">1/7</div>
+    </div>
+
+    <!-- SLIDE 2 : OBJECTIF -->
+    <div class="slide">
+        <div class="glow-blue" style="background: radial-gradient(circle, rgba(16,185,129,0.08) 0%, rgba(5,5,5,0) 70%);"></div>
+        
+        <div class="content">
+            <div class="header-tag">
+                <span class="text-blue-500">01.</span> À propos
+            </div>
+            
+            <div class="bg-surface border border-border rounded-[40px] p-12 flex-grow flex flex-col justify-center relative overflow-hidden">
+                <div class="absolute top-10 right-10 opacity-10">
+                    <i data-lucide="target" class="w-48 h-48"></i>
+                </div>
+                
+                <p class="text-[45px] font-medium leading-[1.4] text-white mb-12 relative z-10">
+                    Étudiant en BUT Génie Électrique et Informatique Industrielle, je recherche une alternance de 3 ans en tant qu'Apprenti Chargé d'Affaires ou Apprenti Technico-Commercial dans le secteur de l'automatisme.
+                </p>
+                
+                <p class="text-[35px] font-medium leading-[1.5] text-textMuted relative z-10">
+                    Orienté solutions et doté d'un fort esprit pratique, je souhaite mettre mes compétences techniques et mon aisance relationnelle au service de vos projets.
+                </p>
+            </div>
+        </div>
+        <div class="page-number">2/7</div>
+    </div>
+
+    <!-- SLIDE 3 : COMPÉTENCES -->
+    <div class="slide">
+        <div class="content">
+            <div class="header-tag">
+                <span class="text-blue-500">02.</span> Compétences GEII & Clés
+            </div>
+            
+            <div class="grid grid-cols-2 gap-6 flex-grow">
+                
+                <!-- Gestion -->
+                <div class="bg-surface border border-border rounded-[30px] p-8 flex flex-col">
+                    <div class="w-16 h-16 bg-green-400/10 rounded-2xl flex items-center justify-center mb-6 text-green-400">
+                        <i data-lucide="users" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Gestion de Projet</h3>
+                    <ul class="space-y-4 text-xl text-textMuted list-none">
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-green-400 mt-2.5"></div> Analyse du besoin client</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-green-400 mt-2.5"></div> Vulgarisation technique</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-green-400 mt-2.5"></div> Écoute active</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-green-400 mt-2.5"></div> Chiffrage & Suivi</li>
+                    </ul>
+                </div>
+
+                <!-- Outils Logiciels -->
+                <div class="bg-surface border border-border rounded-[30px] p-8 flex flex-col">
+                    <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 text-blue-400">
+                        <i data-lucide="monitor" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Outils Logiciels</h3>
+                    <ul class="space-y-4 text-xl text-textMuted list-none">
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-blue-400 mt-2.5"></div> TIA Portal V18</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-blue-400 mt-2.5"></div> Programmation C/C++ (Arduino)</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-blue-400 mt-2.5"></div> SolidWorks & Proteus</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-blue-400 mt-2.5"></div> KiCad & LT Spice</li>
+                    </ul>
+                </div>
+
+                <!-- Manuel -->
+                <div class="bg-surface border border-border rounded-[30px] p-8 flex flex-col">
+                    <div class="w-16 h-16 bg-orange-500/10 rounded-2xl flex items-center justify-center mb-6 text-orange-400">
+                        <i data-lucide="wrench" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Technique Manuelle</h3>
+                    <ul class="space-y-4 text-xl text-textMuted list-none">
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-orange-400 mt-2.5"></div> Habilitation Électrique B1V</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-orange-400 mt-2.5"></div> Câblage d'armoires</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-orange-400 mt-2.5"></div> Appareils de mesure (Oscillo)</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-orange-400 mt-2.5"></div> Fabrication de cartes</li>
+                    </ul>
+                </div>
+
+                <!-- Théorie -->
+                <div class="bg-surface border border-border rounded-[30px] p-8 flex flex-col">
+                    <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-6 text-purple-400">
+                        <i data-lucide="brain" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Savoirs Théoriques</h3>
+                    <ul class="space-y-4 text-xl text-textMuted list-none">
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-purple-400 mt-2.5"></div> Logique séquentielle (Grafcet)</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-purple-400 mt-2.5"></div> Architecture Automate</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-purple-400 mt-2.5"></div> Lois de l'électricité</li>
+                        <li class="flex gap-3"><div class="w-2 h-2 rounded-full bg-purple-400 mt-2.5"></div> Lecture de schémas</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="page-number">3/7</div>
+    </div>
+
+    <!-- SLIDE 4 : PROJETS -->
+    <div class="slide">
+        <div class="glow-purple"></div>
+        <div class="content">
+            <div class="header-tag">
+                <span class="text-blue-500">03.</span> Projets marquants
+            </div>
+            
+            <div class="space-y-6 flex-grow">
+                
+                <div class="bg-surface border border-border p-8 rounded-[30px] flex items-center gap-8">
+                    <div class="w-24 h-24 bg-purple-500/10 rounded-2xl flex items-center justify-center text-purple-400 flex-shrink-0">
+                        <i data-lucide="rocket" class="w-12 h-12"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold text-white mb-2">Projet Spatial ARISS (SOPHIE)</h3>
+                        <p class="text-xl text-textMuted leading-relaxed">
+                            Liaison radio spatiale avec l'ISS. Pilotage du projet étudiant, gestion événementielle et technique, vulgarisation scientifique pour les collégiens.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-surface border border-border p-8 rounded-[30px] flex items-center gap-8">
+                    <div class="w-24 h-24 bg-blue-500/10 rounded-2xl flex items-center justify-center text-blue-400 flex-shrink-0">
+                        <i data-lucide="layout-dashboard" class="w-12 h-12"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold text-white mb-2">CalTracker (SaaS & IA)</h3>
+                        <p class="text-xl text-textMuted leading-relaxed">
+                            Développement d'une application web de nutrition avec intégration d'Intelligence Artificielle pour l'analyse photo des repas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-surface border border-border p-8 rounded-[30px] flex items-center gap-8">
+                    <div class="w-24 h-24 bg-orange-500/10 rounded-2xl flex items-center justify-center text-orange-400 flex-shrink-0">
+                        <i data-lucide="zap" class="w-12 h-12"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold text-white mb-2">Kart à Hélice & Thermomètre</h3>
+                        <p class="text-xl text-textMuted leading-relaxed">
+                            Conception de A à Z : analyse du cahier des charges, CAO, conception de schémas et PCB, fabrication, montage manuel et tests de robustesse.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="page-number">4/7</div>
+    </div>
+
+    <!-- SLIDE 5 : EXPERIENCES -->
+    <div class="slide">
+        <div class="content">
+            <div class="header-tag">
+                <span class="text-blue-500">04.</span> Expérience Professionnelle
+            </div>
+            
+            <div class="bg-surface border border-border rounded-[40px] p-10 flex-grow flex flex-col justify-center relative">
+                
+                <div class="absolute inset-y-10 left-[48px] w-0.5 bg-white/10 rounded-full"></div>
+
+                <div class="space-y-10">
+                    <!-- Expérience 1 -->
+                    <div class="relative pl-12">
+                        <div class="absolute left-[-2px] top-2 w-4 h-4 bg-blue-500 rounded-full border-4 border-surface shadow-[0_0_10px_rgba(59,130,246,0.5)]"></div>
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-3xl font-bold text-white">Ouvrier de Production</h3>
+                                <p class="text-xl text-blue-400 font-medium">Annet Blanchisserie</p>
+                            </div>
+                            <span class="bg-white/5 text-textMuted border border-white/10 px-4 py-1 rounded-full text-lg font-medium">2025</span>
+                        </div>
+                        <p class="text-xl text-textMuted mt-2">Gestion du flux textile, respect des cadences et travail d'équipe soutenu.</p>
+                    </div>
+
+                    <!-- Expérience 2 -->
+                    <div class="relative pl-12">
+                        <div class="absolute left-[-2px] top-2 w-4 h-4 bg-orange-400 rounded-full border-4 border-surface shadow-[0_0_10px_rgba(251,146,60,0.5)]"></div>
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-3xl font-bold text-white">Agent de Manutention</h3>
+                                <p class="text-xl text-orange-400 font-medium">LIEBHERR</p>
+                            </div>
+                            <span class="bg-white/5 text-textMuted border border-white/10 px-4 py-1 rounded-full text-lg font-medium">2023</span>
+                        </div>
+                        <p class="text-xl text-textMuted mt-2">Déstockage et démontage de pièces. Rigueur et logistique industrielle.</p>
+                    </div>
+
+                    <!-- Expérience 3 -->
+                    <div class="relative pl-12">
+                        <div class="absolute left-[-2px] top-2 w-4 h-4 bg-purple-400 rounded-full border-4 border-surface shadow-[0_0_10px_rgba(192,132,252,0.5)]"></div>
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-3xl font-bold text-white">Bénévolat FCPE</h3>
+                                <p class="text-xl text-purple-400 font-medium">Lycée A. KASTLER</p>
+                            </div>
+                            <span class="bg-white/5 text-textMuted border border-white/10 px-4 py-1 rounded-full text-lg font-medium">07/2023</span>
+                        </div>
+                        <p class="text-xl text-textMuted mt-2">Accueil des élèves, suivi des stocks, préparation des commandes et encaissements.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="page-number">5/7</div>
+    </div>
+
+    <!-- SLIDE 6 : FORMATIONS -->
+    <div class="slide">
+        <div class="glow-blue" style="background: radial-gradient(circle, rgba(16,185,129,0.08) 0%, rgba(5,5,5,0) 70%);"></div>
+        <div class="content">
+            <div class="header-tag">
+                <span class="text-blue-500">05.</span> Formations & Parcours
+            </div>
+            
+            <div class="flex-grow flex flex-col justify-center space-y-8">
+                
+                <div class="bg-surface border border-border rounded-[30px] p-10 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl"></div>
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-4xl font-bold text-white">B.U.T. GEII</h3>
+                            <p class="text-2xl text-blue-400 font-medium mt-2">IUT de Bordeaux</p>
+                        </div>
+                        <span class="bg-white/10 text-white px-4 py-2 rounded-xl text-xl font-bold">En cours</span>
+                    </div>
+                    <p class="text-2xl text-textMuted mt-4">Génie Électrique et Informatique Industrielle.</p>
+                </div>
+
+                <div class="bg-surface border border-border rounded-[30px] p-10 relative overflow-hidden">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-4xl font-bold text-white">Baccalauréat STI2D</h3>
+                            <p class="text-2xl text-purple-400 font-medium mt-2">Lycée A. KASTLER</p>
+                        </div>
+                        <span class="bg-white/10 text-white px-4 py-2 rounded-xl text-xl font-bold">2025</span>
+                    </div>
+                    <p class="text-2xl text-textMuted mt-4">Mention Bien.</p>
+                </div>
+
+            </div>
+        </div>
+        <div class="page-number">6/7</div>
+    </div>
+
+    <!-- SLIDE 7 : CONTACT -->
+    <div class="slide">
+        <div class="glow-blue" style="top: 30%; left: 30%;"></div>
+        
+        <div class="content justify-center items-center text-center">
+            
+            <h2 class="text-[65px] font-bold text-white leading-tight mb-8 relative z-20">
+                Une opportunité <br> d'alternance ?
+            </h2>
+            <p class="text-3xl text-textMuted mb-16 max-w-2xl relative z-20">
+                Contactez-moi pour en discuter !
+            </p>
+
+            <div class="w-full max-w-3xl space-y-6 relative z-20">
+                <div class="bg-surface border border-border p-6 rounded-3xl flex items-center justify-center gap-6">
+                    <i data-lucide="mail" class="w-8 h-8 text-blue-400"></i>
+                    <span class="text-3xl font-semibold text-white">marius.coudurier@etu.u-bordeaux.fr</span>
+                </div>
+                
+                <div class="bg-surface border border-border p-6 rounded-3xl flex items-center justify-center gap-6">
+                    <i data-lucide="phone" class="w-8 h-8 text-green-400"></i>
+                    <span class="text-3xl font-semibold text-white">06 49 55 98 96</span>
+                </div>
+
+                <div class="bg-surface border border-border p-6 rounded-3xl flex items-center justify-center gap-6">
+                    <i data-lucide="car" class="w-8 h-8 text-orange-400"></i>
+                    <span class="text-3xl font-semibold text-white">Permis B - Véhiculé</span>
+                </div>
+            </div>
+
+        </div>
+        <div class="page-number">7/7</div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
