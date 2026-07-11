@@ -154,7 +154,7 @@
             <div class="lg:col-span-8 space-y-8">
                 <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[1.1]">
                     Marius <span class="text-textMuted">Coudurier |</span><br>
-                    Ingénierie & <span
+                    Automatisme & <span
                         class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Solutions Client.</span>
                 </h1>
 
@@ -162,7 +162,7 @@
                     <p class="text-xl md:text-2xl font-light leading-relaxed text-white italic">
                         " Passionné par la technique, j'ai d'abord évolué dans <span
                             class="text-blue-400">les domaines de l'électricité et de la domotique</span>.
-                        Aujourd'hui, mon objectif est de faire le pont entre l'ingénierie et le terrain : <span class="text-purple-400">traduire la complexité technique</span> en solutions performantes, parfaitement adaptées aux enjeux commerciaux et industriels des entreprises. "
+                        Aujourd'hui, mon objectif est de concevoir et d'intégrer des systèmes performants : <span class="text-purple-400">m'appuyer sur l'automatisme</span> pour répondre aux défis techniques et industriels des entreprises de demain. "
                     </p>
                 </div>
 
@@ -170,7 +170,7 @@
                     <a href="cv.html" target="_blank"
                         class="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-bold rounded-full transition-all duration-300 shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_30px_rgba(168,85,247,0.5)] transform hover:-translate-y-1">
                         <i data-lucide="file-text" class="w-6 h-6"></i>
-                        <span>Voir mon CV (Alternance Technico-Commercial)</span>
+                        <span>Voir mon CV (Alternance Technicien en Automatisme)</span>
                     </a>
                 </div>
 
@@ -377,31 +377,36 @@
             </div>
 
             <!-- Théorique & Manuel (Bottom Grid) -->
-            <div class="flex justify-center">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
+            <div class="mb-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
                     <!-- Théorique & Méthode -->
                     <div class="bg-surface border border-border p-8 rounded-3xl hover:border-blue-500/30 transition-all group flex flex-col">
                         <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 text-blue-400 group-hover:scale-110 transition-transform">
                             <i data-lucide="brain" class="w-6 h-6"></i>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-6">Savoirs Théoriques</h3>
-                        <ul class="space-y-4 text-textMuted text-sm italic flex-grow">
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-blue-500"></div> Logique séquentielle (Grafcet)
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-blue-500"></div> Lecture & Analyse de schémas
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-blue-500"></div> Lois fondamentales de l'électricité
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-blue-500"></div> Gestion de projet & Travail en équipe
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-blue-500"></div> Rédaction de documentation technique
-                            </li>
-                        </ul>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 flex-grow">
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-blue-500/20 transition-colors">
+                                <i data-lucide="git-branch" class="w-5 h-5 text-blue-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Logique séquentielle</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-blue-500/20 transition-colors">
+                                <i data-lucide="file-search" class="w-5 h-5 text-blue-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Analyse schémas</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-blue-500/20 transition-colors">
+                                <i data-lucide="zap" class="w-5 h-5 text-blue-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Lois électricité</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-blue-500/20 transition-colors">
+                                <i data-lucide="users" class="w-5 h-5 text-blue-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Gestion d'équipe</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-blue-500/20 transition-colors sm:col-span-2 lg:col-span-2">
+                                <i data-lucide="file-text" class="w-5 h-5 text-blue-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Rédaction de documentation technique</span>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Compétences Manuelles -->
@@ -410,20 +415,24 @@
                             <i data-lucide="wrench" class="w-6 h-6"></i>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-6">Savoir-Faire Manuel</h3>
-                        <ul class="space-y-4 text-textMuted text-sm italic flex-grow">
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-orange-500"></div> Appareils de mesure (Multimètre & Oscillo)
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-orange-500"></div> Habilitation Électrique B1V
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-orange-500"></div> Câblage d'armoires électriques
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-2 h-2 rounded-full bg-orange-500"></div> Fabrication de cartes
-                            </li>
-                        </ul>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 flex-grow">
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-orange-500/20 transition-colors">
+                                <i data-lucide="activity" class="w-5 h-5 text-orange-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Appareils mesure</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-orange-500/20 transition-colors">
+                                <i data-lucide="shield" class="w-5 h-5 text-orange-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Habilitation B1V</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-orange-500/20 transition-colors">
+                                <i data-lucide="cable" class="w-5 h-5 text-orange-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Câblage armoires</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/5 hover:border-orange-500/20 transition-colors">
+                                <i data-lucide="cpu" class="w-5 h-5 text-orange-400/50"></i>
+                                <span class="text-sm text-textMuted font-medium">Fabrication cartes</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -551,10 +560,6 @@
                         </button>
                     </div>
                 </div>
-            </div>
-        </section>
-    </main>late-x-1 transition-transform"></i>
-                </button>
             </div>
         </section>
     </main>
@@ -2399,7 +2404,7 @@
         <header class="animate-slide-up text-center mb-12">
             <h1 class="text-4xl md:text-5xl font-bold mb-4">Restons en <span class="text-white">Contact</span></h1>
             <p class="text-textMuted text-lg leading-relaxed max-w-2xl mx-auto">
-                Actuellement à la recherche d'une alternance en tant que <strong class="text-white">Technico-Commercial dans le secteur de l'automatisme et de l'informatique industrielle</strong> pour la rentrée.<br>Rencontrons-nous pour échanger sur les défis techniques et commerciaux de votre entreprise !
+                Actuellement à la recherche d'une alternance en tant que <strong>Technicien en Automatisme</strong> pour la rentrée.<br>Rencontrons-nous pour échanger sur les défis techniques et industriels de votre entreprise !
             </p>
         </header>
 

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marius Coudurier | Lettre de Motivation Endress+Hauser</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        bg: '#050505', surface: '#121212', border: '#2A2A2A', surfaceHover: '#1A1A1A',
+                        textMain: '#EDEDED', textMuted: '#A1A1AA', accent: '#3B82F6'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #050505; color: #EDEDED; -webkit-font-smoothing: antialiased; }
+        .noise-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;
+            z-index: 50; opacity: 0.03; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        
+        .cv-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #0a0a0a;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+            min-height: 1414px; 
+        }
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+            body { background: none; padding: 0 !important; margin: 0 !important; }
+            @page { margin: 0; size: A4; }
+            .noise-bg { display: none !important; }
+            
+            * { 
+                font-family: Arial, Helvetica, sans-serif !important; 
+                text-rendering: auto !important;
+            }
+            .print-hide { display: none !important; }
+            
+            .cv-container { 
+                box-shadow: none !important; 
+                border: none !important; 
+                max-width: none !important; 
+                width: 794px !important;
+                border-radius: 0 !important; 
+                background-color: #ffffff !important;
+                height: 1122px !important; 
+                overflow: hidden !important;
+                page-break-inside: avoid !important;
+            }
+            
+            .print-top-header { background-color: #1e3a8a !important; color: #ffffff !important; }
+            .print-top-header h1, .print-top-header h2, .print-top-header h3, .print-top-header span { color: #ffffff !important; }
+            .print-top-header i { color: #60a5fa !important; }
+            
+            .bg-bg { background-color: #ffffff !important; }
+            .text-white { color: #0f172a !important; }
+            .text-textMuted { color: #334155 !important; }
+            
+            .print-text { color: #1e293b !important; }
+            .border-border { border-color: transparent !important; }
+        }
+    </style>
+</head>
+<body class="relative min-h-screen p-4 sm:p-8 lg:p-12">
+    <div class="noise-bg"></div>
+
+    <div class="flex justify-between items-center max-w-[1000px] mx-auto mb-8 print-hide">
+        <a href="index.html" class="flex items-center gap-2 text-textMuted hover:text-white transition-colors">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i> Retour au Portfolio
+        </a>
+        <button onclick="window.print()" class="flex items-center gap-2 px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 rounded-full text-white text-sm font-medium transition-all">
+            <i data-lucide="printer" class="w-4 h-4"></i> Imprimer / PDF
+        </button>
+    </div>
+
+    <div class="cv-container rounded-3xl border border-border overflow-hidden flex flex-col relative z-10 bg-bg">
+        
+        <div class="print-top-header w-full bg-surface p-8 border-b border-border flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-6">
+                <div class="w-24 h-24 rounded-full border-2 border-blue-500/30 overflow-hidden flex-shrink-0 shadow-[0_0_20px_rgba(59,130,246,0.15)] print-hide">
+                    <img src="./data/photo.jpg" alt="Marius Coudurier" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col gap-1">
+                    <h1 class="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500 uppercase tracking-tight">
+                        Marius Coudurier
+                    </h1>
+                    <h2 class="text-lg font-bold text-white tracking-tight uppercase">
+                        Candidature : Alternance Technico-Commercial
+                    </h2>
+                </div>
+            </div>
+            
+            <div class="flex flex-col gap-2 text-sm text-textMuted text-right">
+                <span class="flex items-center justify-end gap-2"><i data-lucide="phone" class="w-4 h-4 text-blue-400"></i> 06.49.55.98.96</span>
+                <span class="flex items-center justify-end gap-2"><i data-lucide="mail" class="w-4 h-4 text-blue-400"></i> marius.coudurier.1423@gmail.com</span>
+                <span class="flex items-center justify-end gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-blue-400"></i> Castres-Gironde</span>
+                <span class="flex items-center justify-end gap-2"><i data-lucide="link" class="w-4 h-4 text-blue-400"></i> Portfolio en ligne</span>
+            </div>
+        </div>
+
+        <div class="p-10 sm:p-14 flex-grow flex flex-col justify-start">
+            
+            <div class="flex justify-between items-start mb-10">
+                <div class="text-sm text-textMuted font-medium space-y-1">
+                    <p class="font-bold text-white print-text">À l'attention de :</p>
+                    <p>Endress+Hauser</p>
+                    <p>[Adresse de l'entreprise]</p>
+                </div>
+                <div class="text-sm text-textMuted font-medium text-right">
+                    <p>Fait à Castres-Gironde, le 25 Juin 2026</p>
+                </div>
+            </div>
+
+            <h3 class="text-lg font-bold text-white mb-8 border-l-4 border-blue-500 pl-4 print-text">
+                Objet : Candidature pour une alternance en tant que Technico-Commercial / Chargé d'Affaires
+            </h3>
+
+            <div class="space-y-6 text-textMuted leading-relaxed print-text text-justify text-[15px] sm:text-base">
+                <p>Madame, Monsieur,</p>
+                
+                <p>Le positionnement d'Endress+Hauser est unique : au-delà de la simple fourniture de capteurs, vous apportez la fiabilité indispensable aux procédés industriels complexes. Ce défi, qui consiste à optimiser la production tout en garantissant une précision technique absolue, s'inscrit exactement dans la continuité de mon parcours. C’est cette culture de la mesure et de l'automatisme que je souhaite servir.</p>
+
+                <p>Devenir un bon Chargé d'Affaires exige selon moi de savoir traduire une complexité technique en argument commercial. Mon profil s'est construit sur cette dualité. En développant l'application web CalTracker (une solution logicielle d'analyse d'image par IA dédiée au suivi nutritionnel), j'ai appris à concevoir un produit technique complexe, mais surtout à le défendre en partant du besoin précis de l'utilisateur – une vraie logique d'avant-vente. Par ailleurs, mon rôle dans le développement de la visibilité du projet spatial universitaire SOPHIE m'a poussé à vulgariser des concepts pointus auprès d'interlocuteurs variés, du grand public aux profils experts, tout en assurant la coordination d'équipe.</p>
+
+                <p>Sur le plan technique, ma formation en automatisme et électronique (maîtrise de TIA Portal, analyse de datasheets) me permet de ne pas simplement appliquer un cahier des charges, mais de le chiffrer et d’en justifier la rentabilité. Mes expériences sur le terrain, notamment chez Liebherr et Annet Blanchisserie, m'ont confronté aux réalités de la production : je sais ce que coûte un arrêt de ligne. C'est cette sensibilité industrielle, alliée à une vision orientée "solutions", que je veux mettre à profit pour conseiller vos clients dans le choix de leurs instruments de mesure.</p>
+
+                <p>Rejoindre Endress+Hauser en alternance, c'est l'opportunité pour moi de mettre mon socle technique au service de la performance commerciale B2B. Rigoureux et orienté résultats, je saurai aborder chaque besoin client comme un challenge technique et business à remporter en équipe.</p>
+
+                <p>Je serais ravi de vous exposer de vive voix comment je compte m'investir dans vos projets lors d'un entretien.</p>
+
+                <p>Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</p>
+                
+                <div class="mt-12 pt-4 w-48">
+                    <p class="font-bold text-white print-text">Marius Coudurier</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
