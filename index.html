@@ -1077,85 +1077,116 @@
     </main>
 
     <!-- ================= PAGE CALTRACKER ================= -->
-    <main id="caltrackerPage" class="hidden-page w-full max-w-7xl mt-24 space-y-24 z-20 pb-24">
+    <main id="caltrackerPage" class="hidden-page w-full max-w-7xl mt-24 space-y-20 z-20 pb-24">
 
-        <header
-            class="animate-slide-up relative overflow-hidden bg-surface border border-border rounded-3xl p-8 md:p-12">
-            <div
-                class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-green-900/10 to-transparent pointer-events-none">
-            </div>
-
-            <div class="relative z-10 space-y-8">
-                <div>
-                    <span class="text-sm font-bold text-green-400 uppercase tracking-wider mb-2 block">Application
-                        SaaS</span>
-                    <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight leading-tight">
-                        CalTracker : suivi nutrition et sport
+        <!-- Hero -->
+        <header class="animate-slide-up relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-8 md:p-14">
+            <div class="absolute -top-32 -right-24 w-[28rem] h-[28rem] rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 grid lg:grid-cols-[1.1fr_1fr] gap-10 items-end">
+                <div class="space-y-6">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-emerald-300">
+                        <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> Application web et Android
+                    </span>
+                    <h1 class="text-5xl md:text-7xl font-bold tracking-tight leading-[0.95]">
+                        Cal<span class="text-emerald-400">Tracker</span>
                     </h1>
-                    <p class="text-green-500 font-medium flex items-center gap-2">
-                        <i data-lucide="sparkles" class="w-5 h-5"></i> Application web et Android, créée et développée
-                        à l'aide d'outils d'Intelligence Artificielle.
+                    <p class="text-xl md:text-2xl text-white/80 font-medium leading-snug max-w-xl">
+                        Le suivi nutrition et sport qui se remplit en une photo.
                     </p>
-                </div>
-
-                <div class="max-w-4xl prose prose-invert">
-                    <h2 class="text-2xl font-bold text-white mb-4 mt-8 flex items-center gap-3">
-                        <i data-lucide="file-text" class="text-green-400 w-6 h-6"></i> Résumé du Projet
-                    </h2>
-                    <p class="text-textMuted leading-relaxed mb-6">
-                        CalTracker est un dashboard de suivi nutritionnel moderne, pensé pour être à la fois
-                        ultra-rapide et ergonomique. Conçu avec une approche « Data-First », il permet aux utilisateurs
-                        de consigner leurs repas de manière fluide et intelligente, en s'appuyant sur l'Intelligence
-                        Artificielle et la reconnaissance de codes-barres.
+                    <p class="text-textMuted leading-relaxed max-w-xl">
+                        Un journal quotidien rapide, pensé « data-first » : photo du repas, code-barres, recettes et activité, avec l'IA pour faire le gros du travail. Conçu et développé avec des outils d'intelligence artificielle.
                     </p>
-
-                    <h2 class="text-xl font-bold text-white mb-4 mt-8 flex items-center gap-3">
-                        <i data-lucide="zap" class="text-green-400 w-6 h-6"></i> Fonctionnalités Clés
-                    </h2>
-                    <ul class="text-textMuted leading-relaxed mb-6 list-disc list-inside space-y-2">
-                        <li><strong>Analyse de repas par photo :</strong> estimation des aliments, portions, calories et macronutriments (Gemini via le Vercel AI SDK), avec possibilité d'approfondir par une description libre.</li>
-                        <li><strong>Scanner de code-barres :</strong> lecture par la caméra et récupération des données produit via OpenFoodFacts.</li>
-                        <li><strong>Journal quotidien :</strong> calories et macros du jour, compteur d'eau avec objectif réglable, plats enregistrés ajoutés par portions.</li>
-                        <li><strong>Recettes :</strong> dossiers, filtres, favoris, notes, mode cuisine avec recalcul des portions, création manuelle, génération par IA à partir du frigo et import depuis un lien de recette.</li>
-                        <li><strong>Activité et santé :</strong> suivi des sports et des badges, connexion à Health Connect sur Android (pas, fréquence cardiaque, séances).</li>
-                        <li><strong>Progression :</strong> historique et graphiques interactifs.</li>
-                        <li><strong>Application Android :</strong> APK installable qui charge le site en ligne, donc mise à jour en même temps que lui.</li>
-                        <li><strong>Comptes personnels :</strong> chaque utilisateur crée son compte, avec des règles de sécurité limitant l'accès à ses propres données.</li>
-                    </ul>
-
-                    <h2 class="text-xl font-bold text-white mb-4 mt-8 flex items-center gap-3">
-                        <i data-lucide="layers" class="text-green-400 w-6 h-6"></i> Stack Technique Orientée Performance
-                    </h2>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="tech-pill">Next.js 16 (App Router)</span>
-                        <span class="tech-pill">React 19</span>
-                        <span class="tech-pill">TypeScript</span>
-                        <span class="tech-pill">Tailwind CSS v4</span>
-                        <span class="tech-pill">HeroUI</span>
-                        <span class="tech-pill">TanStack Query v5</span>
-                        <span class="tech-pill">Zod &amp; React Hook Form</span>
-                        <span class="tech-pill">Recharts</span>
-                        <span class="tech-pill">Vercel AI SDK + Gemini</span>
-                        <span class="tech-pill">ZXing (code-barres)</span>
-                        <span class="tech-pill">Firebase</span>
-                        <span class="tech-pill">Android · Health Connect</span>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="#calDemo" class="px-6 py-3 bg-white text-black rounded-full font-bold text-sm hover:bg-white/90 transition-all">Essayer la démo</a>
+                        <a href="https://cal-tracker-gamma.vercel.app/" target="_blank" rel="noopener" class="px-6 py-3 border border-white/20 text-white rounded-full font-bold text-sm hover:bg-white/10 transition-all">Ouvrir dans un onglet</a>
                     </div>
                 </div>
+                <dl class="grid grid-cols-3 gap-3 text-center">
+                    <div class="rounded-2xl border border-white/10 bg-black/30 p-4"><dt class="text-xs uppercase tracking-wider text-textMuted">IA</dt><dd class="mt-1 text-lg font-bold">Gemini</dd></div>
+                    <div class="rounded-2xl border border-white/10 bg-black/30 p-4"><dt class="text-xs uppercase tracking-wider text-textMuted">Web</dt><dd class="mt-1 text-lg font-bold">Next.js 16</dd></div>
+                    <div class="rounded-2xl border border-white/10 bg-black/30 p-4"><dt class="text-xs uppercase tracking-wider text-textMuted">Mobile</dt><dd class="mt-1 text-lg font-bold">Android</dd></div>
+                </dl>
             </div>
         </header>
 
-        <!-- Aperçu -->
-        <section class="animate-slide-up" style="animation-delay: 0.2s;">
-            <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
-                <i data-lucide="monitor" class="text-green-400 w-8 h-8"></i> Aperçu et essai
-            </h2>
-            <div class="max-w-4xl mx-auto rounded-2xl overflow-hidden border border-border shadow-2xl bg-black">
-                <iframe src="https://cal-tracker-gamma.vercel.app/" title="CalTracker, application en direct" loading="lazy" allow="camera; clipboard-write" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:720px;border:0;display:block;"></iframe>
+        <!-- Démo -->
+        <section id="calDemo" class="animate-slide-up scroll-mt-28" style="animation-delay: 0.1s;">
+            <div class="flex items-end justify-between gap-4 mb-6 flex-wrap">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-widest text-emerald-300 mb-2">Démo en direct</p>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight">L'application, sans quitter le portfolio</h2>
+                </div>
+                <a href="https://cal-tracker-gamma.vercel.app/signup" target="_blank" rel="noopener" class="text-sm font-semibold text-white/80 hover:text-white underline underline-offset-4">Créer un compte d'essai</a>
             </div>
-            <p class="text-textMuted text-sm text-center mt-4">Application en direct : vous pouvez naviguer, vous connecter ou créer un compte directement ici.</p>
-            <div class="flex flex-wrap justify-center gap-4 mt-8">
-                <a href="https://cal-tracker-gamma.vercel.app/" target="_blank" rel="noopener" class="px-6 py-3 bg-white text-black rounded-full font-bold text-sm hover:bg-white/90 transition-all">Ouvrir l'application</a>
-                <a href="https://cal-tracker-gamma.vercel.app/signup" target="_blank" rel="noopener" class="px-6 py-3 border border-white/20 text-white rounded-full font-bold text-sm hover:bg-white/10 transition-all">Créer un compte d'essai</a>
+            <div class="rounded-[1.5rem] border border-white/10 bg-black shadow-2xl overflow-hidden">
+                <div class="flex items-center gap-2 border-b border-white/10 bg-white/[0.03] px-4 py-3">
+                    <span class="h-2.5 w-2.5 rounded-full bg-white/20"></span><span class="h-2.5 w-2.5 rounded-full bg-white/20"></span><span class="h-2.5 w-2.5 rounded-full bg-white/20"></span>
+                    <span class="ml-3 text-xs text-textMuted truncate">cal-tracker-gamma.vercel.app</span>
+                </div>
+                <iframe src="https://cal-tracker-gamma.vercel.app/" title="CalTracker, application en direct" loading="lazy" allow="camera; clipboard-write" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:760px;border:0;display:block;"></iframe>
+            </div>
+            <p class="text-textMuted text-sm mt-4">Naviguez, connectez-vous ou créez un compte directement ici. Si l'affichage intégré pose problème sur votre navigateur, utilisez « Ouvrir dans un onglet ».</p>
+        </section>
+
+        <!-- Fonctionnalités -->
+        <section class="animate-slide-up">
+            <p class="text-xs font-semibold uppercase tracking-widest text-emerald-300 mb-2">Fonctionnalités</p>
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-8">Tout ce qu'il faut pour tenir son journal</h2>
+            <div class="grid gap-4 md:grid-cols-6">
+                <article class="md:col-span-4 rounded-3xl border border-white/10 bg-gradient-to-br from-emerald-400/10 to-transparent p-7">
+                    <i data-lucide="camera" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Analyse de repas par photo</h3>
+                    <p class="text-textMuted leading-relaxed">Estimation des aliments, portions, calories et macronutriments (Gemini via le Vercel AI SDK), avec une description libre pour affiner.</p>
+                </article>
+                <article class="md:col-span-2 rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+                    <i data-lucide="scan-barcode" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Code-barres</h3>
+                    <p class="text-textMuted leading-relaxed">Lecture par la caméra, données produit via OpenFoodFacts.</p>
+                </article>
+                <article class="md:col-span-2 rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+                    <i data-lucide="book-open" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Journal quotidien</h3>
+                    <p class="text-textMuted leading-relaxed">Calories et macros du jour, compteur d'eau, plats enregistrés par portions.</p>
+                </article>
+                <article class="md:col-span-2 rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+                    <i data-lucide="chef-hat" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Recettes</h3>
+                    <p class="text-textMuted leading-relaxed">Dossiers, favoris, mode cuisine, génération par IA depuis le frigo, import depuis un lien.</p>
+                </article>
+                <article class="md:col-span-2 rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+                    <i data-lucide="heart-pulse" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Activité et santé</h3>
+                    <p class="text-textMuted leading-relaxed">Sports, badges, Health Connect sur Android (pas, fréquence cardiaque, séances).</p>
+                </article>
+                <article class="md:col-span-3 rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+                    <i data-lucide="line-chart" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Progression</h3>
+                    <p class="text-textMuted leading-relaxed">Historique et graphiques interactifs.</p>
+                </article>
+                <article class="md:col-span-3 rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+                    <i data-lucide="shield-check" class="w-6 h-6 text-emerald-300 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Comptes personnels</h3>
+                    <p class="text-textMuted leading-relaxed">Chaque utilisateur a son compte, avec des règles de sécurité limitant l'accès à ses propres données. APK Android installable, mis à jour avec le site.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Stack -->
+        <section class="animate-slide-up">
+            <p class="text-xs font-semibold uppercase tracking-widest text-emerald-300 mb-2">Stack technique</p>
+            <div class="flex flex-wrap gap-2 mt-4">
+                <span class="tech-pill">Next.js 16 (App Router)</span>
+                <span class="tech-pill">React 19</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Tailwind CSS v4</span>
+                <span class="tech-pill">HeroUI</span>
+                <span class="tech-pill">TanStack Query v5</span>
+                <span class="tech-pill">Zod &amp; React Hook Form</span>
+                <span class="tech-pill">Recharts</span>
+                <span class="tech-pill">Vercel AI SDK + Gemini</span>
+                <span class="tech-pill">ZXing (code-barres)</span>
+                <span class="tech-pill">Firebase</span>
+                <span class="tech-pill">Android · Health Connect</span>
             </div>
         </section>
 
