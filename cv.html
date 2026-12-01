@@ -142,6 +142,14 @@
             }
         }
     </style>
+<style>@media print{
+.print-right-col{padding:14px 20px !important}.print-left-col{padding:12px 16px !important;gap:9px !important}.print-left-col .space-y-3>*+*{margin-top:4px !important}.print-left-col p{font-size:9.5px !important;line-height:1.3 !important}.print-left-col li{font-size:11px !important}.print-left-col .space-y-4>*+*{margin-top:6px !important}
+.print-top-header{padding:12px 20px !important}.print-top-header h1{font-size:24px !important}.print-top-header h2{font-size:15px !important}
+.print-top-header .w-28{width:80px !important;height:100px !important}
+.print-right-col .space-y-3>*+*{margin-top:5px !important}.print-right-col .space-y-4>*+*{margin-top:8px !important}
+.print-right-col p{font-size:9.5px !important;line-height:1.3 !important}.print-right-col h5{font-size:11.5px !important}.print-right-col h4{margin-bottom:3px !important}
+.print-right-col .mb-3{margin-bottom:4px !important}.print-right-col .space-y-4>*+*{margin-top:5px !important}.print-right-col .space-y-3>*+*{margin-top:3px !important}.print-right-col h3{font-size:11px !important}.print-right-col .py-1{padding-top:1px !important;padding-bottom:1px !important}.print-right-col h4{font-size:10px !important}.print-right-col p{font-size:9px !important;line-height:1.25 !important}.print-right-col h5{font-size:11px !important}.print-right-col .flex-col.gap-3{gap:4px !important}.print-top-header{padding:8px 18px !important}.print-top-header .w-28{width:64px !important;height:80px !important}.print-top-header h1{font-size:21px !important}.print-top-header h2{font-size:13px !important}.print-right-col{padding:10px 18px !important}.print-right-col h5{font-size:10.5px !important}.print-right-col .mb-1{margin-bottom:0 !important}
+}</style>
 </head>
 <body class="relative min-h-screen p-4 sm:p-8 lg:p-12">
     <div class="noise-bg"></div>
@@ -172,7 +180,7 @@
                     Recherche d'Alternance :<br>Technicien en Automatisme
                 </h1>
                 <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight uppercase mt-1">
-                    Étudiant en BUT Génie Électrique et Informatique Industrielle
+                    Étudiant en BUT Génie électrique et informatique industrielle, 2e année
                 </h2>
                 <h3 class="text-sm sm:text-base font-medium text-textMuted uppercase tracking-wider border-l-2 border-blue-500 pl-3 mx-auto sm:mx-0 w-fit">
                     Marius Coudurier
@@ -180,203 +188,96 @@
             </div>
         </div>
 
-        <!-- 2 COLUMNS BELOW -->
-        <div class="flex flex-col sm:flex-row w-full flex-grow print-flex-row">
-            
-            <!-- LEFT COLUMN (Smaller) -->
-            <div class="print-left-col w-full sm:w-[35%] bg-surface/40 p-5 sm:p-6 border-r border-border flex flex-col gap-5">
-                
-                <!-- Contact -->
-                <section>
-                    <h2 class="text-xs font-bold text-white uppercase tracking-widest mb-4 flex items-center gap-2">
-                        <i data-lucide="contact" class="w-4 h-4 text-blue-400"></i> Contact
-                    </h2>
-                    <ul class="space-y-4 text-sm text-textMuted">
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="calendar" class="w-4 h-4 mt-0.5 text-blue-400/70"></i>
-                            <span>Né en 2007</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="mail" class="w-4 h-4 mt-0.5 text-blue-400/70"></i>
-                            <span class="break-all">marius.coudurier.1423@gmail.com</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="phone" class="w-4 h-4 mt-0.5 text-blue-400/70"></i>
-                            <span>06.49.55.98.96</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-blue-400/70"></i>
-                            <span>Castres-Gironde</span>
-                        </li>
-                    </ul>
-                </section>
 
-                <!-- Badges (Permis & Langues) -->
-                <section class="flex flex-col gap-4">
-                    <div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
-                        <span class="text-sm font-bold text-white uppercase tracking-wider">Permis B</span>
-                    </div>
-                    
-                    <h2 class="text-xs font-bold text-white uppercase tracking-widest mt-2 mb-2 flex items-center gap-2">
-                        <i data-lucide="globe" class="w-4 h-4 text-green-400"></i> Langues
-                    </h2>
-                    <div class="space-y-2">
-                        <div class="bg-white/5 border border-white/10 rounded-lg p-3 flex justify-between items-center">
-                            <span class="text-sm font-bold text-white uppercase tracking-wider">Français</span>
-                            <span class="text-xs font-bold text-blue-400 bg-blue-400/10 px-2 py-1 rounded">Natif</span>
-                        </div>
-                        <div class="bg-white/5 border border-white/10 rounded-lg p-3 flex justify-between items-center">
-                            <span class="text-sm font-bold text-white uppercase tracking-wider">Anglais</span>
-                            <span class="text-xs font-bold text-green-400 bg-green-400/10 px-2 py-1 rounded">B2</span>
-                        </div>
-                    </div>
-                </section>
-                
-                <!-- Centres d'intérêt -->
-                <section>
-                    <h2 class="text-xs font-bold text-white uppercase tracking-widest mb-3 flex items-center gap-2">
-                        <i data-lucide="heart" class="w-4 h-4 text-red-400"></i> Centres d'intérêt
-                    </h2>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-2 py-1 bg-white/5 border border-white/10 rounded-md text-[10px] text-textMuted uppercase tracking-wide">Activités sportives</span>
-                        <span class="px-2 py-1 bg-white/5 border border-white/10 rounded-md text-[10px] text-textMuted uppercase tracking-wide">Musique</span>
-                        <span class="px-2 py-1 bg-white/5 border border-white/10 rounded-md text-[10px] text-textMuted uppercase tracking-wide">Lecture</span>
-                        <span class="px-2 py-1 bg-white/5 border border-white/10 rounded-md text-[10px] text-textMuted uppercase tracking-wide">Pâtisserie</span>
-                        <span class="px-2 py-1 bg-white/5 border border-white/10 rounded-md text-[10px] text-textMuted uppercase tracking-wide">Projets domotiques</span>
-                    </div>
-                </section>
+<div class="flex flex-col sm:flex-row w-full flex-grow print-flex-row">
+<div class="print-left-col w-full sm:w-[38%] bg-surface/40 p-5 sm:p-6 border-r border-border flex flex-col gap-5">
+<section><h2 class="text-xs font-bold text-white uppercase tracking-widest mb-4 flex items-center gap-2"><i data-lucide="contact" class="w-4 h-4 text-blue-400"></i> Contact</h2>
+<ul class="space-y-4 text-sm text-textMuted">
+<li class="flex items-start gap-3"><i data-lucide="calendar" class="w-4 h-4 mt-0.5 text-blue-400/70"></i><span class="">19 ans</span></li>
+<li class="flex items-start gap-3"><i data-lucide="mail" class="w-4 h-4 mt-0.5 text-blue-400/70"></i><span class="break-all">marius.coudurier.1423@gmail.com</span></li>
+<li class="flex items-start gap-3"><i data-lucide="phone" class="w-4 h-4 mt-0.5 text-blue-400/70"></i><span class="">06.49.55.98.96</span></li>
+<li class="flex items-start gap-3"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-blue-400/70"></i><span class="">33640 Castres-Gironde</span></li>
+</ul></section>
+<section class="flex flex-col gap-4">
+<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center"><span class="text-sm font-bold text-white uppercase tracking-wider">Permis B</span></div>
+<h2 class="text-xs font-bold text-white uppercase tracking-widest mt-2 mb-2 flex items-center gap-2"><i data-lucide="globe" class="w-4 h-4 text-green-400"></i> Langues</h2>
+<div class="bg-white/5 border border-white/10 rounded-lg p-3 flex justify-between items-center"><span class="text-sm font-bold text-white uppercase tracking-wider">Anglais</span><span class="text-xs font-bold text-green-400 bg-green-400/10 px-2 py-1 rounded">B2</span></div>
+</section>
+<section><h2 class="text-xs font-bold text-white uppercase tracking-widest mb-3 flex items-center gap-2"><i data-lucide="heart" class="w-4 h-4 text-red-400"></i> Centres d'intérêt</h2>
+<div class="space-y-3">
+<div><h4 class="font-bold text-blue-400 text-[11px] mb-1 uppercase tracking-wide">Sports</h4><p class="text-[11px] text-textMuted leading-relaxed">Pratique assidue de la musculation, de la course à pied et du vélo, une heure par jour au total.</p></div>
+<div><h4 class="font-bold text-blue-400 text-[11px] mb-1 uppercase tracking-wide">Rugby</h4><p class="text-[11px] text-textMuted leading-relaxed">Passionné de l'UBB.</p></div>
+<div><h4 class="font-bold text-blue-400 text-[11px] mb-1 uppercase tracking-wide">Loisirs</h4><p class="text-[11px] text-textMuted leading-relaxed">Administration d'un serveur domotique local, Home Assistant sur mini PC, et d'un agent d'intelligence artificielle personnel. Lecture d'ouvrages : ingénierie, affaires, économie, stratégie, développement personnel.</p></div>
+</div></section>
+<section><h2 class="text-xs font-bold text-white uppercase tracking-widest mb-3 flex items-center gap-2"><i data-lucide="cpu" class="w-4 h-4 text-purple-400"></i> Domaines de compétence</h2><div class="space-y-3">
+<div><h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Génie électrique</h4><p class="text-[11px] text-textMuted leading-relaxed">Conception de cartes électroniques : schémas, routage, soudure de précision.</p></div>
+<div><h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Automatisme</h4><p class="text-[11px] text-textMuted leading-relaxed">Programmation d'automates, GRAFCET, GEMMA, supervision locale.</p></div>
+<div><h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Informatique</h4><p class="text-[11px] text-textMuted leading-relaxed">TIA Portal Siemens V17 et V18 ; Proteus 8 (ISIS et ARES) ; SolidWorks 2023 ; langages C++ et C ; outils web React et Supabase.</p></div>
+<div><h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Fabrication et mesures</h4><p class="text-[11px] text-textMuted leading-relaxed">Impression 3D, découpe laser, oscilloscope, multimètre.</p></div>
+<div><h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Électricité</h4><p class="text-[11px] text-textMuted leading-relaxed">Lecture de schémas industriels, électricité domestique, outillage de mesure.</p></div>
+<div><h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Transversales</h4><p class="text-[11px] text-textMuted leading-relaxed">Travail en équipe, rigueur de conception, argumentation, autonomie.</p></div>
+</div></section>
+</div>
+<div class="w-full sm:w-[62%] p-5 sm:p-6 print-right-col"><div class="space-y-4">
+<section><div class="bg-white/5 py-1 px-4 rounded-md mb-3 border border-white/10 text-center"><h3 class="text-sm font-bold text-white uppercase tracking-widest">Formation</h3></div><div class="flex flex-col gap-3">
+<div class="relative pl-4 border-l-2 border-orange-500/50"><h4 class="font-bold text-white text-sm">BUT Génie électrique et informatique industrielle <span class="text-textMuted font-normal text-xs">| IUT de Bordeaux</span></h4><p class="text-xs text-blue-400 mt-1 italic">Depuis 2025, 2e année en cours</p></div>
+<div class="relative pl-4 border-l-2 border-orange-500/50"><h4 class="font-bold text-white text-sm">Baccalauréat STI2D <span class="text-textMuted font-normal text-xs">| 2025, mention Très Bien, Talence</span></h4></div>
+</div></section>
 
-                <!-- Compétences (Moved to Left) -->
-                <section class="mt-2">
-                    <h2 class="text-xs font-bold text-white uppercase tracking-widest mb-3 flex items-center gap-2">
-                        <i data-lucide="cpu" class="w-4 h-4 text-purple-400"></i> Compétences
-                    </h2>
-                    <div class="space-y-4">
-                        <div>
-                            <h4 class="font-bold text-blue-400 text-[11px] mb-1 uppercase tracking-wide">Gestion de Projet</h4>
-                            <p class="text-[11px] text-textMuted leading-relaxed">Analyse du besoin, chiffrage, architecture système, vulgarisation, conduite de projets.</p>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Automatisme & IA</h4>
-                            <p class="text-[11px] text-textMuted leading-relaxed">Programmation automates (TIA Portal), intégration IHM, Systèmes embarqués (C/C++, Arduino), IA & Optimisation.</p>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-white text-[11px] mb-1 uppercase tracking-wide">Conception & Matériel</h4>
-                            <p class="text-[11px] text-textMuted leading-relaxed">CAO (Solidworks), Routage (Proteus), Impression 3D, Montage, Mesures, Diagnostic.</p>
-                        </div>
-                    </div>
-                </section>
-            </div>
+<section><div class="bg-white/5 py-1 px-4 rounded-md mb-3 border border-white/10 text-center"><h3 class="text-sm font-bold text-white uppercase tracking-widest">Expériences</h3></div><div class="space-y-4">
+<div><h4 class="text-xs font-bold text-purple-400 mb-2 uppercase tracking-wider">Projets universitaires en BUT GEII :</h4><div class="space-y-3">
+<div class="relative pl-4 border-l border-purple-500/50">
+<div class="absolute w-2 h-2 bg-purple-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Domotique</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">depuis 09/2026</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Conception d'un module communicant autonome : capteurs, actionneurs, transmission sans fil vers un serveur. <span class="text-blue-400">Acquis : intégration matérielle et communication.</span></p></div>
+<div class="relative pl-4 border-l border-purple-500/50">
+<div class="absolute w-2 h-2 bg-purple-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Automatisme et supervision industrielle</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">01/2026 – 06/2026</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Programmation d'un automate sous TIA Portal, cycle par GRAFCET, modes de marche et d'arrêt par GEMMA, supervision locale. <span class="text-blue-400">Acquis : structuration d'un cycle de commande, mise en service.</span></p></div>
+<div class="relative pl-4 border-l border-purple-500/50">
+<div class="absolute w-2 h-2 bg-purple-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Kart à hélice</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">01/2026 – 04/2026</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Conception complète d'une carte électronique : schémas, routage de circuit imprimé, soudure, choix et justification des composants. <span class="text-blue-400">Acquis : rigueur de conception, documentation technique.</span></p></div>
+</div></div>
+<div><h4 class="text-xs font-bold text-blue-400 mb-3 uppercase tracking-wider">Expériences saisonnières :</h4><div class="space-y-3">
+<div class="relative pl-4 border-l border-blue-500/50">
+<div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Ouvrier de production <span class='text-textMuted font-normal text-xs'>| Annet Blanchisserie</span></h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">07/2025 – 08/2025 et 08/2026</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Gestion du flux textile en équipe, respect des cadences, des normes d'hygiène et de sécurité.</p></div>
+<div class="relative pl-4 border-l border-blue-500/50">
+<div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Agent de manutention <span class='text-textMuted font-normal text-xs'>| LIEBHERR</span></h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">08/2023</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Déstockage, démontage de structures de stockage, réorganisation de locaux.</p></div>
+<div class="relative pl-4 border-l border-blue-500/50">
+<div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Bénévolat <span class='text-textMuted font-normal text-xs'>| FCPE du lycée A. Kastler</span></h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">07/2023</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Accueil des élèves, préparation des commandes, suivi des stocks, encaissements.</p></div>
+</div></div>
+<div><h4 class="text-xs font-bold text-green-400 mb-3 uppercase tracking-wider">Expérience personnelle :</h4><div class="space-y-3">
+<div class="relative pl-4 border-l border-green-500/50">
+<div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Projet Aurora</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">depuis 10/2026</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Plateforme web d'acquisition et de rénovation immobilière, menée avec une cofondatrice ; projet en développement, statut national d'étudiant-entrepreneur.</p></div>
+<div class="relative pl-4 border-l border-green-500/50">
+<div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Parlement des étudiants à Bordeaux</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">depuis 09/2026</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Député dans des simulations parlementaires pour proposer, créer, défendre et retravailler des lois.</p></div>
+<div class="relative pl-4 border-l border-green-500/50">
+<div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Domotique et électricité</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">2023 – aujourd'hui</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Rénovation d'installations électriques ; scénarios automatisés déclenchés selon des conditions pour réduire la consommation d'énergie ; pilotage à distance.</p></div>
+<div class="relative pl-4 border-l border-green-500/50">
+<div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1"><h5 class="font-bold text-white text-sm">Ingénierie</h5><span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">2024 – 2025</span></div>
+<p class="text-[11px] text-textMuted leading-snug">Éclairage d'ambiance suivant les couleurs de l'écran, piloté par microcontrôleur, composants soudés ; enceinte connectée à internet améliorée : menuiserie, conception, intégration audio.</p></div>
+</div></div>
+</div></section>
+</div></div></div>
+</div>
 
-            <!-- RIGHT COLUMN (Larger) -->
-            <div class="w-full sm:w-[65%] p-5 sm:p-6 print-right-col">
-                
-                <div class="space-y-4">
-                    <!-- Diplômes -->
-                    <section>
-                        <div class="bg-white/5 py-1 px-4 rounded-md mb-3 border border-white/10 text-center">
-                            <h3 class="text-sm font-bold text-white uppercase tracking-widest">Diplômes</h3>
-                        </div>
-                        <div class="flex flex-col gap-3">
-                            <div class="relative pl-4 border-l-2 border-orange-500/50">
-                                <h4 class="font-bold text-white text-sm">BUT Génie Électrique et Informatique Industrielle <span class="text-textMuted font-normal text-xs">(1ère année)</span></h4>
-                                <p class="text-xs text-blue-400 mt-1 italic">Parcours futur : Automatisme et Informatique Industrielle</p>
-                            </div>
-                            <div class="relative pl-4 border-l-2 border-orange-500/50">
-                                <h4 class="font-bold text-white text-sm">Baccalauréat STI2D <span class="text-textMuted font-normal text-xs">- 2025 - Mention Bien</span></h4>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Expériences (Formations, Pro, Perso) -->
-                    <section>
-                        <div class="bg-white/5 py-1 px-4 rounded-md mb-3 border border-white/10 text-center">
-                            <h3 class="text-sm font-bold text-white uppercase tracking-widest">Expériences</h3>
-                        </div>
-                        
-                        <div class="space-y-4">
-                            <!-- Projets Formations -->
-                            <div>
-                                <h4 class="text-xs font-bold text-purple-400 mb-2 uppercase tracking-wider">Formation (Projets) :</h4>
-                                <div class="space-y-3">
-                                    <div class="relative pl-4 border-l border-purple-500/50">
-                                        <div class="absolute w-2 h-2 bg-purple-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <h5 class="font-bold text-white text-sm mb-1">Projet Mission SOPHIE (ARISS)</h5>
-                                        <p class="text-[11px] text-textMuted leading-snug">Bénévolat et assistance sur le projet de communication spatiale. Accompagnement technique et logistique des équipes (Radioamateurs, Lycée) et aide à l'organisation globale de l'événement.</p>
-                                    </div>
-                                    <div class="relative pl-4 border-l border-purple-500/50">
-                                        <div class="absolute w-2 h-2 bg-purple-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <h5 class="font-bold text-white text-sm mb-1">Kart à Hélice (Télécommandé)</h5>
-                                        <p class="text-[11px] text-textMuted leading-snug">Réalisation en équipe d'un kart télécommandé. Recherche de composants, optimisation par rapport au budget alloué et présentation des solutions techniques au client.</p>
-                                    </div>
-                                    <div class="relative pl-4 border-l border-purple-500/50">
-                                        <div class="absolute w-2 h-2 bg-purple-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <h5 class="font-bold text-white text-sm mb-1">Système Embarqué (Thermomètre)</h5>
-                                        <p class="text-[11px] text-textMuted leading-snug">Création complète d'une carte électronique : élaboration des schémas, routage PCB sous Proteus, soudure des composants et tests de validation.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Pro -->
-                            <div>
-                                <h4 class="text-xs font-bold text-blue-400 mb-3 uppercase tracking-wider">Professionnel :</h4>
-                                <div class="space-y-3">
-                                    <div class="relative pl-4 border-l border-blue-500/50">
-                                        <div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1">
-                                            <h5 class="font-bold text-white text-sm">Ouvrier de Production <span class="text-textMuted font-normal text-xs">| Annet Blanchisserie</span></h5>
-                                            <span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">07/2025 – 08/2025</span>
-                                        </div>
-                                        <p class="text-[11px] text-textMuted mt-0.5 leading-snug">Gestion du flux textile en équipe, respect des cadences de production et des normes d'hygiène/ sécurité.</p>
-                                    </div>
-                                    <div class="relative pl-4 border-l border-blue-500/50">
-                                        <div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1">
-                                            <h5 class="font-bold text-white text-sm">Agent de Manutention <span class="text-textMuted font-normal text-xs">| LIEBHERR</span></h5>
-                                            <span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">08/2023</span>
-                                        </div>
-                                        <p class="text-[11px] text-textMuted mt-0.5 leading-snug">Destockage, démontage de structures de stockage et réorganisation des locaux.</p>
-                                    </div>
-                                    <div class="relative pl-4 border-l border-blue-500/50">
-                                        <div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1">
-                                            <h5 class="font-bold text-white text-sm">Bénévolat <span class="text-textMuted font-normal text-xs">| FCPE - Lycée A. KASTLER</span></h5>
-                                            <span class="text-[10px] font-medium text-textMuted mt-1 sm:mt-0">07/2023</span>
-                                        </div>
-                                        <p class="text-[11px] text-textMuted mt-0.5 leading-snug">Accueil des élèves, préparation des commandes, suivi des stocks et encaissements.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Perso -->
-                            <div>
-                                <h4 class="text-xs font-bold text-green-400 mb-3 uppercase tracking-wider">Personnel :</h4>
-                                <div class="space-y-3">
-                                    <div class="relative pl-4 border-l border-green-500/50">
-                                        <div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <h5 class="font-bold text-white text-sm mb-1">SaaS Nutrition & IA (CalTracker)</h5>
-                                        <p class="text-[11px] text-textMuted leading-snug">Développement d'une application web de suivi nutritionnel. Recodage intégral d'une solution existante avec des outils modernes pour l'adapter à un besoin personnel.</p>
-                                    </div>
-                                    <div class="relative pl-4 border-l border-green-500/50">
-                                        <div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <h5 class="font-bold text-white text-sm mb-1">Domotique & Électricité</h5>
-                                        <p class="text-[11px] text-textMuted leading-snug">Rénovation d'installations et optimisation énergétique via scénarios automatisés et pilotage à distance.</p>
-                                    </div>
-                                    <div class="relative pl-4 border-l border-green-500/50">
-                                        <div class="absolute w-2 h-2 bg-green-500 rounded-full -left-[4.5px] top-1.5"></div>
-                                        <h5 class="font-bold text-white text-sm mb-1">Ingénierie Maker</h5>
-                                        <p class="text-[11px] text-textMuted leading-snug">Développement d'un système Ambilight Maison (Microcontrôleur, Soudure) et "Upcycling" d'une enceinte connectée (Menuiserie, Design & Intégration Audio).</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-            </div>
-        </div>
-    </div>
     <script>
         lucide.createIcons();
     </script>
 </body>
 </html>
+
