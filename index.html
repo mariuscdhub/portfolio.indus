@@ -3218,8 +3218,14 @@ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
         function filterProjects(category, btnElement) {
             const grid = document.getElementById('projects-grid');
             if (grid) if (category === 'all') grid.removeAttribute('data-f'); else grid.setAttribute('data-f', category);
-            document.querySelectorAll('.project-filter-btn').forEach(btn => btn.classList.remove('active'));
-            if (btnElement) btnElement.classList.add('active');
+            document.querySelectorAll('.project-filter-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-white/10', 'text-white', 'border-white/20');
+                btn.classList.add('bg-transparent', 'text-textMuted', 'border-white/10');
+            });
+            if (btnElement) {
+                btnElement.classList.remove('bg-transparent', 'text-textMuted', 'border-white/10');
+                btnElement.classList.add('active', 'bg-white/10', 'text-white', 'border-white/20');
+            }
             document.querySelectorAll('.project-item').forEach(project => {
                 project.style.display = (category === 'all' || project.getAttribute('data-category') === category) ? 'block' : 'none';
             });
