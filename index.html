@@ -814,64 +814,25 @@ window.__pfMap=MAP;
 
 
     <!-- ================= PAGE SPEAK ================= -->
-    <main id="speakPage" class="hidden-page w-full max-w-7xl mt-24 space-y-16 z-20 pb-24">
-        <header class="animate-slide-up relative overflow-hidden bg-surface border border-border rounded-3xl p-8 md:p-12">
-            <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-indigo-900/15 to-transparent pointer-events-none"></div>
-            <div class="relative z-10 space-y-8">
-                <div>
-                    <span class="text-sm font-bold text-indigo-400 uppercase tracking-wider mb-2 block">Projet Entrepreneurial • 2026</span>
-                    <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight leading-tight">
-                        Speak — Dictée Vocale IA Contextuelle pour Windows
-                    </h1>
-                    <p class="text-indigo-400 font-medium flex items-center gap-2">
-                        <i data-lucide="mic" class="w-5 h-5"></i> Application desktop autonome opérationnelle, en phase finale de peaufinage.
-                    </p>
-                </div>
-
-                <div class="max-w-4xl space-y-6">
-                    <h2 class="text-2xl font-bold text-white flex items-center gap-3">
-                        <i data-lucide="info" class="text-indigo-400 w-6 h-6"></i> Présentation du Projet
-                    </h2>
-                    <p class="text-textMuted leading-relaxed">
-                        Speak est une application native Windows de dictée vocale intelligente et de reformulation par IA.
-                        Elle détecte automatiquement le contexte d'utilisation (application active ou page web comme Gmail, ChatGPT, éditeurs de code)
-                        pour adapter le ton et la mise en forme du texte dicté avant de l'insérer directement dans le champ actif.
-                    </p>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-                        <div class="bg-black/30 border border-white/10 rounded-2xl p-6 space-y-3">
-                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
-                                <i data-lucide="cpu" class="w-5 h-5 text-indigo-400"></i> Architecture &amp; Moteurs IA
-                            </h3>
-                            <ul class="space-y-2 text-sm text-textMuted">
-                                <li>• Transcription ultra-rapide via <strong>Groq Whisper</strong> (~150 ms) ou OpenAI Whisper.</li>
-                                <li>• Post-traitement adaptatif : <strong>Gemini 2.5 Flash</strong>, Llama 3.3 70B, ou 100% local via <strong>Ollama / LM Studio</strong>.</li>
-                                <li>• Exécutable Windows autonome compilé avec interface web locale embarquée.</li>
-                            </ul>
-                        </div>
-                        <div class="bg-black/30 border border-white/10 rounded-2xl p-6 space-y-3">
-                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
-                                <i data-lucide="sparkles" class="w-5 h-5 text-indigo-400"></i> Fonctionnalités Clés
-                            </h3>
-                            <ul class="space-y-2 text-sm text-textMuted">
-                                <li>• <strong>Pilule flottante HUD</strong> avec onde audio temps réel et sélecteur de mode à la volée.</li>
-                                <li>• <strong>Modes &amp; Prompts</strong> personnalisables (Email, Messagerie, Code, Notes, Prompt IA).</li>
-                                <li>• Historique complet des dictées, VU-mètre micro en direct et bac à sable de test intégré.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="tech-pill">Python</span>
-                        <span class="tech-pill">Windows Desktop</span>
-                        <span class="tech-pill">Groq Whisper</span>
-                        <span class="tech-pill">Gemini 2.5 Flash</span>
-                        <span class="tech-pill">Ollama / LM Studio</span>
-                        <span class="tech-pill">Raccourci Global &amp; HUD</span>
-                    </div>
-                </div>
+    <main id="speakPage" class="hidden-page w-full max-w-7xl mt-24 space-y-8 z-20 pb-24">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-surface border border-border rounded-3xl p-6 md:p-8">
+            <div>
+                <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider mb-1 block">Projet Entrepreneurial • 2026</span>
+                <h1 class="text-2xl md:text-3xl font-bold text-white tracking-tight">
+                    Speak — Page de Présentation
+                </h1>
             </div>
-        </header>
+            <a href="speak.html" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition-colors shrink-0">
+                <span>Ouvrir en plein écran</span>
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+        </div>
+
+        <div class="w-full rounded-3xl overflow-hidden border border-border bg-black shadow-2xl">
+            <iframe src="speak.html" title="Speak — Présentation &amp; Démonstration" loading="lazy"
+                class="w-full h-[82vh] min-h-[680px] border-0"></iframe>
+        </div>
     </main>
 
     <!-- ================= PAGE MISSION: SOPHIE ================= -->
