@@ -1398,6 +1398,10 @@ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
         .wa-row::-webkit-scrollbar-thumb { background: rgba(244,114,182,.35); border-radius: 3px; }
         .wa-row::-webkit-scrollbar-track { background: rgba(255,255,255,.05); border-radius: 3px; }
         .wa-card { flex: 0 0 372px; width: 372px; scroll-snap-align: start; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #0b141a; box-shadow: 0 16px 44px rgba(0,0,0,.45); }
+        .wa-row { overflow: hidden !important; scroll-snap-type: none !important; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%); }
+        .wa-row.wa-grab { cursor: grabbing; }
+        .wa-row::-webkit-scrollbar { display: none !important; }
+        .wa-card { scroll-snap-align: none; }
         .wa-card-title { padding: 11px 16px; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; background: rgba(244,114,182,.08); border-bottom: 1px solid rgba(255,255,255,.08); }
         .wa-card .wa-chat { min-height: 0; height: 302px; max-height: 302px; }
         .wa-card .wa-bubble, .wa-card .wa-chipday { animation: none; }
@@ -1628,7 +1632,7 @@ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
             const row = document.getElementById('waRow');
             if (!row) return;
             const sendSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0b141a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>';
-            Object.keys(HERMES_SCENARIOS).forEach(key => {
+            [...Object.keys(HERMES_SCENARIOS), ...Object.keys(HERMES_SCENARIOS)].forEach(key => {
                 const conf = HERMES_TITLES[key] || ['message-circle', key];
                 const msgs = HERMES_SCENARIOS[key];
                 let idx = 0;
@@ -1661,6 +1665,31 @@ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
                 card.addEventListener('mouseleave', () => { chat.scrollTop = chat.scrollHeight; });
                 row.appendChild(card);
             });
+            const track = document.createElement('div');
+            track.style.cssText = 'display:flex;gap:20px;width:max-content;will-change:transform';
+            while (row.firstChild) track.appendChild(row.firstChild);
+            row.appendChild(track);
+            let setW = 0, x = 0, paused = false, drag = false, lastX = 0, last = performance.now();
+            const speed = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 0 : 55;
+            const measure = () => { const n = track.children.length / 2; setW = track.children[n].offsetLeft - track.children[0].offsetLeft; };
+            const loop = t => {
+                const dt = Math.min(t - last, 60); last = t;
+                if (setW <= 0) measure();
+                if (setW > 0) {
+                    if (!paused && !drag) x += speed * dt / 1000;
+                    x = ((x % setW) + setW) % setW;
+                    track.style.transform = 'translate3d(' + (x - setW) + 'px,0,0)';
+                }
+                requestAnimationFrame(loop);
+            };
+            requestAnimationFrame(loop);
+            window.addEventListener('resize', () => { setW = 0; });
+            row.addEventListener('mouseenter', () => { paused = true; });
+            row.addEventListener('mouseleave', () => { paused = false; });
+            row.addEventListener('pointerdown', e => { drag = true; lastX = e.clientX; row.classList.add('wa-grab'); try { row.setPointerCapture(e.pointerId); } catch (_) {} });
+            row.addEventListener('pointermove', e => { if (!drag) return; x += e.clientX - lastX; lastX = e.clientX; });
+            const end = () => { drag = false; row.classList.remove('wa-grab'); };
+            row.addEventListener('pointerup', end); row.addEventListener('pointercancel', end);
             if (window.lucide) lucide.createIcons();
         })();
     </script>
