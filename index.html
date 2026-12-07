@@ -811,24 +811,10 @@ window.__pfMap=MAP;
 
 
     <!-- ================= PAGE SPEAK ================= -->
-    <main id="speakPage" class="hidden-page w-full max-w-7xl mt-24 space-y-8 z-20 pb-24">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-surface border border-border rounded-3xl p-6 md:p-8">
-            <div>
-                <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider mb-1 block">Projet Entrepreneurial • 2026</span>
-                <h1 class="text-2xl md:text-3xl font-bold text-white tracking-tight">
-                    Speak — Page de Présentation
-                </h1>
-            </div>
-            <a href="superwhisper.html" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition-colors shrink-0">
-                <span>Ouvrir en plein écran</span>
-                <i data-lucide="external-link" class="w-4 h-4"></i>
-            </a>
-        </div>
-
-        <div class="w-full rounded-3xl overflow-hidden border border-border bg-black shadow-2xl">
-            <iframe src="superwhisper.html" title="Speak — Présentation &amp; Démonstration" loading="lazy"
-                class="w-full h-[82vh] min-h-[680px] border-0"></iframe>
+    <main id="speakPage" class="hidden-page w-full max-w-7xl mt-20 z-20">
+        <div style="position:relative; left:50%; transform:translateX(-50%); width:100vw;">
+            <iframe src="superwhisper.html" title="Speak — Présentation" loading="lazy"
+                class="w-full border-0 block" style="height:calc(100vh - 5rem);"></iframe>
         </div>
     </main>
 
@@ -924,150 +910,175 @@ window.__pfMap=MAP;
         </header>
 
 
-        <section class="space-y-8">
+        <section class="space-y-6">
             <style>
-                .aur-badge-demo { display:inline-block; background:rgba(251,191,36,.15); color:#fbbf24; border:1px solid rgba(251,191,36,.4); font-size:10px; font-weight:700; letter-spacing:.12em; padding:3px 10px; border-radius:9999px; text-transform:uppercase; }
-                .aur-card { cursor:pointer; }
-                .aur-card:hover { border-color: rgba(16,185,129,.45); }
-                .aur-dpe { display:inline-flex; align-items:center; justify-content:center; min-width:26px; height:26px; border-radius:8px; font-weight:800; font-size:12px; padding:0 6px; }
-                .aur-dpe-f { background:rgba(251,191,36,.18); color:#fbbf24; border:1px solid rgba(251,191,36,.45); }
-                .aur-dpe-g { background:rgba(248,113,113,.15); color:#f87171; border:1px solid rgba(248,113,113,.45); }
-                .aur-pill-active { background: rgba(16,185,129,.18) !important; border-color: rgba(16,185,129,.55) !important; color: #34d399 !important; }
-                .aur-status { font-size:10px; font-weight:700; padding:2px 8px; border-radius:9999px; text-transform:uppercase; letter-spacing:.06em; }
-                .aur-st-valide { background:rgba(52,211,153,.15); color:#34d399; }
-                .aur-st-a_remplacer { background:rgba(248,113,113,.15); color:#f87171; }
-                .aur-st-travaux_urgents { background:rgba(248,113,113,.2); color:#f87171; }
-                .aur-st-a_auditer { background:rgba(251,191,36,.15); color:#fbbf24; }
+                .ah-bleed { position: relative; left: 50%; transform: translateX(-50%); width: 100vw; }
+                .ah-site { background: linear-gradient(#efe8d2, #fff9e9 30%); color: #2b2e1f; font-family: Georgia, 'Times New Roman', serif; }
+                .ah-wrap { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+                .ah-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px 0; background: #f3edda; border-bottom: 1px solid rgba(43,46,31,.12); }
+                .ah-logo { height: 26px; width: auto; display: block; }
+                .ah-nav { display: flex; gap: 6px; align-items: center; font-size: 13px; color: #3f4137; font-family: Arial, sans-serif; }
+                .ah-nav span { padding: 6px 14px; border-radius: 9999px; }
+                .ah-nav .ah-active { background: #6c744a; color: #fff; }
+                .ah-auth { display: flex; gap: 10px; align-items: center; font-size: 13px; font-family: Arial, sans-serif; }
+                .ah-inscr { background: #6c744a; color: #fff; padding: 7px 16px; border-radius: 9999px; }
+                .ah-banner { background: #efe8d2; text-align: center; font-size: 11.5px; color: #4a4c3f; padding: 7px 16px; font-family: Arial, sans-serif; border-bottom: 1px solid rgba(43,46,31,.1); }
+                .ah-hero { position: relative; min-height: 640px; display: flex; flex-direction: column; justify-content: center; background: url('aurora-hero.jpg') center 30% / cover no-repeat; }
+                .ah-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, rgba(24,26,17,.82) 0%, rgba(24,26,17,.45) 50%, rgba(24,26,17,0) 100%); }
+                .ah-hero-in { position: relative; z-index: 1; padding: 90px 0 110px; }
+                .ah-h1 { color: #fff; font-size: clamp(30px, 4vw, 50px); line-height: 1.12; max-width: 620px; margin: 0 0 18px; font-weight: 400; }
+                .ah-sub { color: rgba(255,255,255,.88); font-size: 15px; max-width: 480px; line-height: 1.55; margin: 0 0 30px; font-family: Arial, sans-serif; }
+                .ah-search { display: flex; align-items: center; gap: 10px; background: #fffdf4; border-radius: 9999px; padding: 8px; max-width: 720px; box-shadow: 0 12px 34px rgba(0,0,0,.28); font-family: Arial, sans-serif; }
+                .ah-field { flex: 1; display: flex; align-items: center; gap: 8px; color: #8a8c80; font-size: 13px; padding: 8px 14px; background: #f6f2e4; border-radius: 9999px; white-space: nowrap; overflow: hidden; }
+                .ah-expl { background: #6c744a; color: #fff; font-size: 13.5px; padding: 10px 22px; border-radius: 9999px; white-space: nowrap; }
+                .ah-scroll { position: absolute; left: 50%; transform: translateX(-50%); bottom: 18px; color: rgba(255,255,255,.85); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-family: Arial, sans-serif; z-index: 1; }
+                .ah-sec { padding: 64px 0; }
+                .ah-row-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+                .ah-h2 { font-size: clamp(24px, 3vw, 36px); font-weight: 400; color: #2b2e1f; margin: 0; }
+                .ah-all { font-size: 12.5px; color: #545b34; text-decoration: underline; font-family: Arial, sans-serif; white-space: nowrap; }
+                .ah-cards { display: flex; gap: 18px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: thin; }
+                .ah-card { flex: 0 0 318px; width: 318px; background: #fffdf6; border: 1px solid rgba(43,46,31,.14); border-radius: 18px; overflow: hidden; }
+                .ah-vis { position: relative; height: 168px; background: #efe8d4; }
+                .ah-vis svg { width: 100%; height: 100%; display: block; }
+                .ah-demo { position: absolute; top: 10px; left: 10px; background: rgba(255,253,246,.92); color: #545b34; font-size: 9.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 4px 10px; border-radius: 9999px; font-family: Arial, sans-serif; border: 1px solid rgba(108,116,74,.45); }
+                .ah-cat { position: absolute; bottom: 10px; left: 10px; background: rgba(43,46,31,.82); color: #f3edda; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 9999px; font-family: Arial, sans-serif; }
+                .ah-body { padding: 16px 16px 18px; }
+                .ah-loc { font-size: 10.5px; letter-spacing: .1em; color: #8a8c80; text-transform: uppercase; font-family: Arial, sans-serif; margin-bottom: 6px; }
+                .ah-title { font-size: 17px; line-height: 1.3; color: #2b2e1f; margin: 0 0 8px; font-weight: 400; }
+                .ah-meta { font-size: 11.5px; color: #6d6f63; line-height: 1.5; font-family: Arial, sans-serif; margin-bottom: 14px; }
+                .ah-prices { display: flex; gap: 12px; border-top: 1px solid rgba(43,46,31,.12); padding-top: 12px; }
+                .ah-prices > div { flex: 1; }
+                .ah-plabel { font-size: 9px; letter-spacing: .09em; color: #8a8c80; text-transform: uppercase; font-family: Arial, sans-serif; }
+                .ah-pval { font-size: 15px; color: #2b2e1f; font-weight: 700; font-family: Arial, sans-serif; }
+                .ah-pval small { font-weight: 400; color: #6d6f63; }
+                .ah-fonc { background: #23261a; color: #f3edda; }
+                .ah-kicker { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(243,237,218,.6); font-family: Arial, sans-serif; margin-bottom: 14px; }
+                .ah-fonc h2 { color: #f3edda; font-size: clamp(26px, 3.4vw, 40px); font-weight: 400; margin: 0 0 34px; }
+                .ah-five { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+                .ah-num { font-size: 12px; color: rgba(243,237,218,.55); font-family: Arial, sans-serif; border-top: 1px solid rgba(243,237,218,.25); padding-top: 10px; margin-bottom: 8px; }
+                .ah-flabel { font-size: 14.5px; line-height: 1.4; color: #f3edda; }
+                .ah-cta { position: relative; background: url('aurora-hero.jpg') center 75% / cover no-repeat; }
+                .ah-cta::before { content: ''; position: absolute; inset: 0; background: rgba(24,26,17,.78); }
+                .ah-cta-in { position: relative; z-index: 1; padding: 84px 0; }
+                .ah-cta h2 { color: #fff; font-size: clamp(28px, 3.6vw, 44px); font-weight: 400; margin: 0 0 14px; }
+                .ah-cta p { color: rgba(255,255,255,.85); font-size: 14.5px; max-width: 520px; line-height: 1.6; margin: 0 0 26px; font-family: Arial, sans-serif; }
+                .ah-contact { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-size: 14.5px; border-bottom: 1px solid rgba(255,255,255,.5); padding-bottom: 4px; }
+                .ah-contact .ah-arr { width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.6); border-radius: 9999px; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+                @media (max-width: 900px) {
+                    .ah-nav { display: none; }
+                    .ah-five { grid-template-columns: repeat(2, 1fr); }
+                    .ah-search { flex-direction: column; align-items: stretch; border-radius: 22px; }
+                    .ah-field { border-radius: 14px; }
+                    .ah-expl { text-align: center; border-radius: 14px; }
+                }
             </style>
             <div class="space-y-3">
                 <h2 class="text-2xl font-bold text-white flex items-center gap-3">
-                    <i data-lucide="mouse-pointer-click" class="text-emerald-400 w-6 h-6"></i> Mode démo — le site en développement
+                    <i data-lucide="home" class="text-emerald-400 w-6 h-6"></i> La page d'accueil du site — réplique statique
                 </h2>
                 <p class="text-textMuted text-sm leading-relaxed max-w-3xl">
-                    Aperçu autonome du site en cours de développement, intégré ici sans quitter le portfolio.
-                    Tous les biens, prix et diagnostics sont fictifs : aucune création de compte, aucune donnée réelle,
-                    aucun accès au site ni à sa base.
+                    Copie statique de la page d'accueil du site en développement, intégrée ici sans quitter le portfolio.
+                    Volontairement bloquée : aucune navigation, aucune connexion ni inscription, aucun lien vers le site,
+                    aucune donnée réelle ni accès à sa base. Les biens et prix affichés sont les exemples fictifs du site,
+                    étiquetés « Bien fictif · Démo ».
                 </p>
             </div>
 
-            <div class="flex flex-wrap items-center gap-3">
-                <select id="aurVille" onchange="auroraRender()" class="bg-black/40 border border-white/15 rounded-full px-4 py-2 text-sm text-white focus:outline-none focus:border-emerald-400/60">
-                    <option value="">Toutes les villes</option>
-                </select>
-                <div class="flex flex-wrap gap-2" id="aurBudget">
-                    <button data-b="" class="tech-pill aur-pill-active" onclick="auroraSetBudget('', this)">Tous budgets</button>
-                    <button data-b="200000" class="tech-pill" onclick="auroraSetBudget('200000', this)">≤ 200 k€</button>
-                    <button data-b="2000000" class="tech-pill" onclick="auroraSetBudget('2000000', this)">≤ 2 M€</button>
-                    <button data-b="max" class="tech-pill" onclick="auroraSetBudget('max', this)">&gt; 2 M€</button>
-                </div>
-                <div class="flex gap-2" id="aurDpe">
-                    <button data-d="" class="tech-pill aur-pill-active" onclick="auroraSetDpe('', this)">DPE tous</button>
-                    <button data-d="F" class="tech-pill" onclick="auroraSetDpe('F', this)">F</button>
-                    <button data-d="G" class="tech-pill" onclick="auroraSetDpe('G', this)">G</button>
+            <div class="ah-bleed">
+                <div class="ah-site">
+                    <div class="ah-header">
+                        <div class="ah-wrap" style="display:flex; align-items:center; justify-content:space-between; gap:24px; width:100%;">
+                            <img src="aurora-logo.png" alt="Aurora" class="ah-logo">
+                            <div class="ah-nav">
+                                <span class="ah-active">Accueil</span><span>Recherche</span><span>Aurore IA</span><span>Simulateur</span><span>Critères</span>
+                            </div>
+                            <div class="ah-auth">
+                                <span>Connexion</span>
+                                <span class="ah-inscr">Inscription</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ah-banner"><strong>Catalogue de démonstration.</strong> Biens, prix, diagnostics et vendeurs fictifs. Visuels illustratifs. Aucun bien disponible à l'achat. Les flux réels ne sont pas encore alimentés.</div>
+
+                    <div class="ah-hero">
+                        <div class="ah-hero-in ah-wrap">
+                            <h3 class="ah-h1">L'excellence de l'acquisition immobilière et des actifs à réhabiliter.</h3>
+                            <p class="ah-sub">Explorez des exemples fictifs de biens à rénover pour découvrir Aurora, en attendant les flux de nos partenaires.</p>
+                            <div class="ah-search">
+                                <div class="ah-field">⌕&nbsp; Mots-clés (ex: immeuble, DPE G, combles, cour…)</div>
+                                <div class="ah-field">⌖&nbsp; Ville (ex: Bordeaux, Paris…)</div>
+                                <div class="ah-expl">Explorer</div>
+                            </div>
+                        </div>
+                        <div class="ah-scroll">Voir les actifs ↓</div>
+                    </div>
+
+                    <div class="ah-sec">
+                        <div class="ah-wrap">
+                            <div class="ah-row-head">
+                                <h3 class="ah-h2">Actifs de la semaine</h3>
+                                <span class="ah-all">Tous les actifs (9) →</span>
+                            </div>
+                            <div class="ah-cards" id="ahCards"></div>
+                        </div>
+                    </div>
+
+                    <div class="ah-fonc">
+                        <div class="ah-sec ah-wrap">
+                            <div class="ah-kicker">Cinq fonctions, un seul parcours de réhabilitation</div>
+                            <h2>Ce que fait Aurora.</h2>
+                            <div class="ah-five">
+                                <div><div class="ah-num">01</div><div class="ah-flabel">Aurore, conseillère IA intégrée</div></div>
+                                <div><div class="ah-num">02</div><div class="ah-flabel">Recherche multicritère et carte</div></div>
+                                <div><div class="ah-num">03</div><div class="ah-flabel">Fiche actif complète</div></div>
+                                <div><div class="ah-num">04</div><div class="ah-flabel">Simulateur d'aides publiques</div></div>
+                                <div><div class="ah-num">05</div><div class="ah-flabel">Fiche critère et checklist de visite en PDF</div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ah-cta">
+                        <div class="ah-cta-in ah-wrap">
+                            <div class="ah-kicker" style="color:rgba(255,255,255,.6);">La suite s'écrit ensemble</div>
+                            <h2>Parlons de votre projet.</h2>
+                            <p>Entreprise, collectivité, partenaire ou simple idée à partager : écrivez-nous, nous vous répondons.</p>
+                            <span class="ah-contact"><span class="ah-arr">↗</span> Nous contacter</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <p class="text-textMuted text-xs" id="aurCount"></p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5" id="aurGrid"></div>
-
-            <div id="aurDetail" class="hidden bg-black/30 border border-emerald-500/25 rounded-2xl p-6 md:p-8 space-y-6"></div>
 
             <p class="text-textMuted text-xs leading-relaxed max-w-3xl">
-                Catalogue de démonstration : biens, prix, diagnostics et vendeurs fictifs, étiquetés comme tels, en attendant des annonces à source et droits établis.
+                Réplique figée de la page d'accueil, sans navigation ni accès au site. Catalogue de démonstration : biens, prix,
+                diagnostics et vendeurs fictifs, étiquetés comme tels, en attendant des annonces à source et droits établis.
             </p>
         </section>
 
         <script>
-        const AURORA_DEMO = [{"ref": "AUR-33000-A", "title": "Hôtel Particulier du XVIIIe Siècle", "city": "Bordeaux", "district": "Triangle d'Or", "surface": 680, "dpe": "G", "price": 1450000.0, "work": 320000.0, "aides": 85000.0, "arv": 2450000.0, "legal": "Succession vacante & indivision homologuée", "patho": ["fissure_structurelle", "merule_termites"], "severity": "75%", "audit": [{"name": "Gros-œuvre & Fondations", "rating": "C4", "status": "valide", "cost": 45000.0, "desc": "Murs maîtres en bon état. Planchers bois à rééquilibrer au R+2."}, {"name": "Toiture & Ardoises", "rating": "C5", "status": "a_remplacer", "cost": 85000.0, "desc": "Rénovation couverture ardoises d’Angers avec lucarnes cintrées."}]}, {"ref": "AUR-33000-PAL", "title": "Palais Bourgeois & Cour d'Honneur Classée", "city": "Bordeaux", "district": "Jardin Public", "surface": 840, "dpe": "G", "price": 1890000.0, "work": 540000.0, "aides": 120000.0, "arv": 3450000.0, "legal": "Dossier réservé sous convention bancaire certifiée", "patho": ["fissure_structurelle"], "severity": "75%", "audit": [{"name": "Pierre de taille & Sculptures Classées", "rating": "C4", "status": "a_auditer", "cost": 180000.0, "desc": "Micro-gommage et restauration des mascarons sous contrôle DRAC."}]}, {"ref": "AUR-69002-C", "title": "Manufacture Rhône & Plateaux Mixtes", "city": "Lyon", "district": "Presqu'île / Confluence", "surface": 420, "dpe": "F", "price": 2100000.0, "work": 450000.0, "aides": 62000.0, "arv": 3200000.0, "legal": "Cession homologuée par tribunal judiciaire", "patho": ["amiante_plomb"], "severity": "75%", "audit": [{"name": "Ossature Métallique & Planchers", "rating": "C4", "status": "valide", "cost": 60000.0, "desc": "Poteaux en fonte industrielle et IPN en bon état de conservation."}]}, {"ref": "AUR-33800-B", "title": "Immeuble en pierre de taille • 280 m²", "city": "Bordeaux", "district": "Nansouty", "surface": 280, "dpe": "G", "price": 125000.0, "work": 118000.0, "aides": 53500, "arv": 310000.0, "legal": "Arrêté de péril allégé (L.511-1)", "patho": ["fissure_structurelle", "amiante_plomb"], "severity": "75%", "audit": [{"name": "Structure & Gros-œuvre", "rating": "C5", "status": "a_auditer", "cost": 24000.0, "desc": "Fissure stabilisée pignon SE. Chaînage et agrafage requis pour lever l’arrêté préfectoral."}]}, {"ref": "AUR-75016-D", "title": "Immeuble Foch — 1 850 m²", "city": "Paris", "district": "16e Arrondissement", "surface": 1850, "dpe": "G", "price": 14500000.0, "work": 4200000.0, "aides": 280000.0, "arv": 26000000.0, "legal": "Occupation à confirmer : squat signalé, expulsion ordonnée par la préfecture", "patho": ["incendie", "fissure_structurelle", "amiante_plomb"], "severity": ">90%", "audit": [{"name": "Planchers bois & Porteurs", "rating": "C6", "status": "travaux_urgents", "cost": 1200000.0, "desc": "Sinistre incendie partiel au R+4 ayant affaibli 2 fermes de comble."}]}, {"ref": "AUR-33300-F", "title": "Ensemble immobilier Chartrons", "city": "Bordeaux", "district": "Chartrons", "surface": 315, "dpe": "F", "price": 168000.0, "work": 142000.0, "aides": 48000.0, "arv": 460000.0, "legal": "Arrêté d’insalubrité remédiable (L.1331-26 CSP)", "patho": ["diogene", "amiante_plomb"], "severity": "75%", "audit": [{"name": "Dégagement Diogène & Désinfection", "rating": "C6", "status": "travaux_urgents", "cost": 18000.0, "desc": "Accumulation massive (Syndrome de Diogène) au R+1 et combles."}]}, {"ref": "AUR-33000-G", "title": "Immeuble de rapport Victoire • 4 lots", "city": "Bordeaux", "district": "Victoire", "surface": 198, "dpe": "G", "price": 112000.0, "work": 65000.0, "aides": 28000.0, "arv": 260000.0, "legal": "Vente directe propriétaire avec audit technique préalable", "patho": ["fissure_structurelle"], "severity": "50%", "audit": [{"name": "Électricité & Chauffage PAC", "rating": "C5", "status": "a_remplacer", "cost": 28000.0, "desc": "Convecteurs grille-pain vétustes et tableau à fusibles."}]}, {"ref": "AUR-33400-TAL", "title": "Hôtel Particulier Talence", "city": "Talence", "district": "Talence Centre", "surface": 240, "dpe": "G", "price": 195000.0, "work": 88000.0, "aides": 36000.0, "arv": 395000.0, "legal": "Succession directe homologuée", "patho": ["fissure_structurelle"], "severity": "50%", "audit": []}, {"ref": "AUR-06400-E", "title": "Domaine de la Croisette & Ruine d’Époque", "city": "Cannes", "district": "Pointe Croisette", "surface": 850, "dpe": "G", "price": 11800000.0, "work": 2800000.0, "aides": 95000.0, "arv": 21500000.0, "legal": "Succession internationale sous curatelle judiciaire", "patho": ["incendie", "merule_termites"], "severity": ">90%", "audit": [{"name": "Démolition partielle & Reprise sous-œuvre", "rating": "C6", "status": "travaux_urgents", "cost": 850000.0, "desc": "Structure sinistrée par incendie il y a 8 ans. Végétation envahissante."}]}];
-        const AUR_PATHO = { fissure_structurelle: 'Fissure structurelle', merule_termites: 'Mérule / termites', amiante_plomb: 'Amiante / plomb', diogene: 'Accumulation (syndrome de Diogène)', incendie: 'Structure sinistrée par incendie' };
-        const AUR_STATUS = { valide: 'Validé', a_remplacer: 'À remplacer', travaux_urgents: 'Travaux urgents', a_auditer: 'À auditer' };
-        let aurBudget = '', aurDpe = '';
-        const aurFmt = n => Math.round(n).toLocaleString('fr-FR') + ' €';
-        function auroraSetBudget(v, btn) { aurBudget = v; document.querySelectorAll('#aurBudget .tech-pill').forEach(b => b.classList.remove('aur-pill-active')); btn.classList.add('aur-pill-active'); auroraRender(); }
-        function auroraSetDpe(v, btn) { aurDpe = v; document.querySelectorAll('#aurDpe .tech-pill').forEach(b => b.classList.remove('aur-pill-active')); btn.classList.add('aur-pill-active'); auroraRender(); }
-        function auroraFiltered() {
-            const ville = document.getElementById('aurVille').value;
-            return AURORA_DEMO.filter(p => {
-                if (ville && p.city !== ville) return false;
-                if (aurDpe && p.dpe !== aurDpe) return false;
-                if (aurBudget === '200000' && p.price > 200000) return false;
-                if (aurBudget === '2000000' && (p.price <= 200000 || p.price > 2000000)) return false;
-                if (aurBudget === 'max' && p.price <= 2000000) return false;
-                return true;
-            });
-        }
-        function auroraRender() {
-            const list = auroraFiltered();
-            document.getElementById('aurCount').textContent = list.length + ' bien' + (list.length > 1 ? 's' : '') + ' affiché' + (list.length > 1 ? 's' : '') + ' — démonstration fictive';
-            document.getElementById('aurGrid').innerHTML = list.map(p => `
-                <div class="aur-card bg-surface border border-border rounded-2xl p-5 space-y-3 transition-all" onclick="auroraShow('${p.ref}')">
-                    <div class="flex items-center justify-between">
-                        <span class="aur-badge-demo">Démo</span>
-                        <span class="text-textMuted text-[10px] font-mono">${p.ref}</span>
-                    </div>
-                    <div>
-                        <h3 class="text-white font-bold leading-snug">${p.title}</h3>
-                        <p class="text-textMuted text-xs mt-1">${p.city} • ${p.district}</p>
-                    </div>
-                    <div class="flex items-center gap-2 text-xs text-textMuted">
-                        <span>${p.surface} m²</span>
-                        <span class="aur-dpe aur-dpe-${p.dpe.toLowerCase()}">${p.dpe}</span>
-                        <span>Travaux ~ ${p.severity}</span>
-                    </div>
-                    <div class="pt-1">
-                        <div class="text-emerald-400 font-bold">${aurFmt(p.price)}</div>
-                        <div class="text-textMuted text-xs">Travaux estimés : ${aurFmt(p.work)}</div>
-                    </div>
-                    <div class="text-emerald-400/90 text-xs font-medium pt-1">Voir la fiche démo →</div>
-                </div>`).join('');
-        }
-        function auroraShow(ref) {
-            const p = AURORA_DEMO.find(x => x.ref === ref);
-            const d = document.getElementById('aurDetail');
-            d.classList.remove('hidden');
-            d.innerHTML = `
-                <div class="flex flex-wrap items-start justify-between gap-3">
-                    <div>
-                        <span class="aur-badge-demo">Fiche de démonstration — aucune donnée réelle</span>
-                        <h3 class="text-xl font-bold text-white mt-2">${p.title}</h3>
-                        <p class="text-textMuted text-sm mt-1">${p.ref} • ${p.city} • ${p.district} • ${p.surface} m² • DPE ${p.dpe}</p>
-                    </div>
-                    <button onclick="document.getElementById('aurDetail').classList.add('hidden')" class="text-textMuted hover:text-white text-sm border border-white/15 rounded-full px-4 py-1.5">Fermer</button>
-                </div>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <div class="bg-surface border border-border rounded-xl p-4"><div class="text-textMuted text-xs mb-1">Prix net vendeur</div><div class="text-white font-bold">${aurFmt(p.price)}</div></div>
-                    <div class="bg-surface border border-border rounded-xl p-4"><div class="text-textMuted text-xs mb-1">Travaux estimés</div><div class="text-white font-bold">${aurFmt(p.work)}</div></div>
-                    <div class="bg-surface border border-border rounded-xl p-4"><div class="text-textMuted text-xs mb-1">Aides éligibles estimées</div><div class="text-white font-bold">${p.aides ? aurFmt(p.aides) : 'Non renseigné'}</div></div>
-                    <div class="bg-surface border border-border rounded-xl p-4"><div class="text-textMuted text-xs mb-1">Valeur après rénovation</div><div class="text-white font-bold">${p.arv ? aurFmt(p.arv) : 'Non renseigné'}</div></div>
-                </div>
-                <div class="space-y-2">
-                    <div class="text-white text-sm font-bold">Situation & pathologies</div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="tech-pill">${p.legal}</span>
-                        ${p.patho.map(x => `<span class="tech-pill">${AUR_PATHO[x] || x}</span>`).join('')}
-                    </div>
-                </div>
-                ${p.audit.length ? `
-                <div class="space-y-3">
-                    <div class="text-white text-sm font-bold">Audit structurel (extrait, 37 points de contrôle)</div>
-                    ${p.audit.map(a => `
-                        <div class="bg-surface border border-border rounded-xl p-4 flex flex-wrap items-center gap-3">
-                            <span class="aur-status aur-st-${a.status}">${AUR_STATUS[a.status] || a.status}</span>
-                            <span class="text-white text-sm font-bold">${a.name}</span>
-                            <span class="text-textMuted text-xs">Cote ${a.rating}</span>
-                            <span class="text-emerald-400 text-xs font-bold ml-auto">${aurFmt(a.cost)}</span>
-                            <p class="w-full text-textMuted text-xs leading-relaxed">${a.desc}</p>
-                        </div>`).join('')}
-                </div>` : ''}
-            `;
-            d.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
-        (function initAuroraDemo() {
-            const sel = document.getElementById('aurVille');
-            [...new Set(AURORA_DEMO.map(p => p.city))].sort().forEach(c => {
-                const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o);
-            });
-            auroraRender();
+        (function () {
+            const AH_VIS = '<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"><rect width="1200" height="800" fill="#efe8d4"/><rect x="40" y="40" width="1120" height="720" fill="none" stroke="#6c744a" stroke-opacity=".45" stroke-width="2"/><g fill="none" stroke="#545b34" stroke-width="3" stroke-opacity=".6"><path d="M420 520h360M450 520V400l150-90 150 90v120M560 520v-90h80v90"/></g><text x="600" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#545b34">Visuel illustratif</text><text x="600" y="648" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" fill="#64655b">Photographie du bien non disponible</text></svg>';
+            const AH_CARDS = [
+                { cat: 'Hôtel Particulier', loc: 'Bordeaux — Nouvelle-Aquitaine', title: "Hôtel Particulier du XVIIIe Siècle", meta: "Surface 680 m² • 12 lots configurables • Succession vacante & indivision homologuée", prix: "1 450 000 €", travaux: "+320 000 €" },
+                { cat: 'Hôtel Particulier', loc: 'Bordeaux — Nouvelle-Aquitaine', title: "Palais Bourgeois & Cour d'Honneur Classée", meta: "Surface 840 m² • 16 lots configurables • Dossier réservé sous convention bancaire certifiée", prix: "1 890 000 €", travaux: "+540 000 €" },
+                { cat: 'Plateaux Tertiaires', loc: 'Lyon — Auvergne-Rhône-Alpes', title: "Manufacture Rhône & Plateaux Mixtes", meta: "Surface 420 m² • 8 lots configurables • Cession homologuée par tribunal judiciaire", prix: "2 100 000 €", travaux: "+450 000 €" },
+                { cat: 'Immeuble de Rapport', loc: 'Bordeaux — Nouvelle-Aquitaine', title: "Immeuble en pierre de taille • 280 m²", meta: "Surface 280 m² • 6 lots configurables • Arrêté de péril allégé (L.511-1)", prix: "125 000 €", travaux: "+118 000 €" },
+                { cat: 'Immeuble de Rapport', loc: 'Paris — Île-de-France', title: "Immeuble Foch — 1 850 m²", meta: "Surface 1 850 m² • 14 lots configurables • Occupation à confirmer : squat signalé, expulsion ordonnée", prix: "14 500 000 €", travaux: "+4 200 000 €" },
+                { cat: 'Hôtel Particulier', loc: "Cannes — Provence-Alpes-Côte d'Azur", title: "Domaine de la Croisette & Ruine d'Époque", meta: "Surface 850 m² • 3 lots configurables • Succession internationale sous curatelle judiciaire", prix: "11 800 000 €", travaux: "+2 800 000 €" }
+            ];
+            const row = document.getElementById('ahCards');
+            if (row) row.innerHTML = AH_CARDS.map(c =>
+                '<div class="ah-card">' +
+                    '<div class="ah-vis">' + AH_VIS + '<span class="ah-demo">Bien fictif · Démo</span><span class="ah-cat">' + c.cat + '</span></div>' +
+                    '<div class="ah-body">' +
+                        '<div class="ah-loc">' + c.loc + '</div>' +
+                        '<h4 class="ah-title">' + c.title + '</h4>' +
+                        '<div class="ah-meta">' + c.meta + '</div>' +
+                        '<div class="ah-prices">' +
+                            '<div><div class="ah-plabel">Prix net vendeur</div><div class="ah-pval">' + c.prix + '</div></div>' +
+                            '<div><div class="ah-plabel">Travaux estim.</div><div class="ah-pval"><small>' + c.travaux + '</small></div></div>' +
+                        '</div>' +
+                    '</div>' +
+                '</div>').join('');
         })();
         </script>
     </main>
@@ -1091,12 +1102,15 @@ window.__pfMap=MAP;
         .wa-inputbar { background: #1f2c34; padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
         .wa-input { flex: 1; background: #2a3942; border-radius: 9999px; padding: 10px 16px; color: #8696a0; font-size: 14px; }
         .wa-send { width: 40px; height: 40px; border-radius: 9999px; background: #00a884; display: flex; align-items: center; justify-content: center; }
-        .wa-scenario { cursor: pointer; flex: 0 0 auto; white-space: nowrap; scroll-snap-align: center; }
-        .wa-scenario.wa-active { background: rgba(244,114,182,.15); border-color: rgba(244,114,182,.5); color: #f472b6; }
-        .wa-scroller { display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto; padding: 6px 10px 12px; scrollbar-width: thin; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
-        .wa-scroller::-webkit-scrollbar { height: 6px; }
-        .wa-scroller::-webkit-scrollbar-thumb { background: rgba(244,114,182,.35); border-radius: 3px; }
-        .wa-scroller::-webkit-scrollbar-track { background: rgba(255,255,255,.05); border-radius: 3px; }
+        .wa-row { display: flex; flex-wrap: nowrap; gap: 20px; overflow-x: auto; padding: 4px 4px 14px; scrollbar-width: thin; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+        .wa-row::-webkit-scrollbar { height: 6px; }
+        .wa-row::-webkit-scrollbar-thumb { background: rgba(244,114,182,.35); border-radius: 3px; }
+        .wa-row::-webkit-scrollbar-track { background: rgba(255,255,255,.05); border-radius: 3px; }
+        .wa-card { flex: 0 0 372px; width: 372px; scroll-snap-align: start; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #0b141a; box-shadow: 0 16px 44px rgba(0,0,0,.45); }
+        .wa-card-title { padding: 11px 16px; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; background: rgba(244,114,182,.08); border-bottom: 1px solid rgba(255,255,255,.08); }
+        .wa-card .wa-chat { min-height: 0; height: 302px; max-height: 302px; }
+        .wa-card .wa-bubble, .wa-card .wa-chipday { animation: none; }
+        .wa-card:hover .wa-bubble, .wa-card:hover .wa-chipday { animation: waIn .35s ease-out both; animation-delay: calc(var(--i) * .38s); }
         @keyframes waIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
         @keyframes waBlink { 0%, 60%, 100% { opacity: .35; } 30% { opacity: 1; } }
     </style>
@@ -1187,45 +1201,16 @@ window.__pfMap=MAP;
         </section>
 
         <section class="space-y-8">
-            <div class="text-center space-y-3">
-                <h2 class="text-2xl font-bold text-white flex items-center justify-center gap-3">
+            <div class="space-y-3">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-3">
                     <i data-lucide="message-circle" class="text-pink-400 w-6 h-6"></i> Voir l'agent en action
                 </h2>
-                <p class="text-textMuted text-sm max-w-2xl mx-auto">
-                    Simulation interactive : fais défiler le menu, choisis un scénario et regarde une conversation type avec l'agent,
-                    telle qu'elle se déroule dans la messagerie. Exemples illustratifs, pas de captures d'écran.
+                <p class="text-textMuted text-sm leading-relaxed max-w-3xl">
+                    Exemples de conversations types avec l'agent, telles qu'elles se déroulent dans la messagerie.
+                    Survole une conversation pour la voir se rejouer depuis le début. Exemples illustratifs, pas de captures d'écran.
                 </p>
-                <div class="wa-scroller pt-2 mx-auto max-w-3xl">
-                    <button onclick="playHermes('prix', this)" class="wa-scenario tech-pill">Suivi de prix</button>
-                    <button onclick="playHermes('vol', this)" class="wa-scenario tech-pill">Vol aller-retour</button>
-                    <button onclick="playHermes('hotel', this)" class="wa-scenario tech-pill">Recherche d'hôtel</button>
-                    <button onclick="playHermes('rdv', this)" class="wa-scenario tech-pill">Prise de rendez-vous</button>
-                    <button onclick="playHermes('doc', this)" class="wa-scenario tech-pill">Rédaction d'un mail</button>
-                    <button onclick="playHermes('fiche', this)" class="wa-scenario tech-pill">Retrouver un document</button>
-                    <button onclick="playHermes('site', this)" class="wa-scenario tech-pill">Création d'un site</button>
-                    <button onclick="playHermes('app', this)" class="wa-scenario tech-pill">Création d'une app</button>
-                </div>
             </div>
-
-            <div class="wa-phone">
-                <div class="wa-header">
-                    <div class="wa-avatar">H</div>
-                    <div>
-                        <div class="wa-name">Hermes</div>
-                        <div class="wa-status">en ligne</div>
-                    </div>
-                </div>
-                <div class="wa-chat" id="waChat">
-                    <div class="wa-chipday">Simulation</div>
-                    <div class="wa-bubble wa-hermes">Choisis un scénario au-dessus pour lancer une conversation simulée.</div>
-                </div>
-                <div class="wa-inputbar">
-                    <div class="wa-input">Message</div>
-                    <div class="wa-send">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0b141a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-                    </div>
-                </div>
-            </div>
+            <div class="wa-row" id="waRow"></div>
         </section>
 
         <section class="space-y-8">
@@ -1338,50 +1323,55 @@ window.__pfMap=MAP;
                 { w: 'h', t: "C'est prêt, je te montre la maquette. Tu me dis ce que tu veux changer et je l'ajuste." }
             ]
         };
-        let hermesRunId = 0;
-        function waSleep(ms) { return new Promise(r => setTimeout(r, ms)); }
-        async function playHermes(key, btn) {
-            document.querySelectorAll('.wa-scenario').forEach(b => b.classList.remove('wa-active'));
-            if (btn) btn.classList.add('wa-active');
-            const run = ++hermesRunId;
-            const chat = document.getElementById('waChat');
-            chat.innerHTML = '';
-            const script = HERMES_SCENARIOS[key] || [];
-            for (const msg of script) {
-                if (run !== hermesRunId) return;
-                if (msg.w === 'day') {
-                    await waSleep(700);
-                    if (run !== hermesRunId) return;
-                    const c = document.createElement('div');
-                    c.className = 'wa-chipday';
-                    c.textContent = msg.t;
-                    chat.appendChild(c);
-                } else if (msg.w === 'me') {
-                    await waSleep(550);
-                    if (run !== hermesRunId) return;
-                    const b = document.createElement('div');
-                    b.className = 'wa-bubble wa-me';
-                    b.textContent = msg.t;
-                    chat.appendChild(b);
-                } else {
-                    const t = document.createElement('div');
-                    t.className = 'wa-typing';
-                    t.innerHTML = '<div class="wa-dot"></div><div class="wa-dot"></div><div class="wa-dot"></div>';
-                    await waSleep(500);
-                    if (run !== hermesRunId) return;
-                    chat.appendChild(t);
-                    chat.scrollTop = chat.scrollHeight;
-                    await waSleep(850);
-                    if (run !== hermesRunId) return;
-                    t.remove();
-                    const b = document.createElement('div');
-                    b.className = 'wa-bubble wa-hermes';
-                    b.textContent = msg.t;
-                    chat.appendChild(b);
-                }
+        const HERMES_TITLES = {
+            prix: ['tag', 'Suivi de prix'],
+            vol: ['plane', 'Vol aller-retour'],
+            hotel: ['bed-double', "Recherche d'hôtel"],
+            rdv: ['calendar-check', 'Prise de rendez-vous'],
+            doc: ['mail', "Rédaction d'un mail"],
+            fiche: ['file-text', 'Retrouver un document'],
+            site: ['globe', "Création d'un site"],
+            app: ['code', "Création d'une app"]
+        };
+        (function renderHermes() {
+            const row = document.getElementById('waRow');
+            if (!row) return;
+            const sendSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0b141a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>';
+            Object.keys(HERMES_SCENARIOS).forEach(key => {
+                const conf = HERMES_TITLES[key] || ['message-circle', key];
+                const msgs = HERMES_SCENARIOS[key];
+                let idx = 0;
+                const bubbles = msgs.map(msg => {
+                    idx++;
+                    if (msg.w === 'day') return '<div class="wa-chipday" style="--i:' + idx + '">' + msg.t + '</div>';
+                    return '<div class="wa-bubble ' + (msg.w === 'me' ? 'wa-me' : 'wa-hermes') + '" style="--i:' + idx + '">' + msg.t + '</div>';
+                }).join('');
+                const card = document.createElement('div');
+                card.className = 'wa-card';
+                card.innerHTML =
+                    '<div class="wa-card-title"><i data-lucide="' + conf[0] + '" class="w-4 h-4 text-pink-400"></i>' + conf[1] + '</div>' +
+                    '<div class="wa-header"><div class="wa-avatar">H</div><div><div class="wa-name">Hermes</div><div class="wa-status">en ligne</div></div></div>' +
+                    '<div class="wa-chat">' + bubbles + '</div>' +
+                    '<div class="wa-inputbar"><div class="wa-input">Message</div><div class="wa-send">' + sendSvg + '</div></div>';
+                const chat = card.querySelector('.wa-chat');
                 chat.scrollTop = chat.scrollHeight;
-            }
-        }
+                card.addEventListener('mouseenter', () => {
+                    chat.scrollTop = 0;
+                    const total = (idx * 0.38 + 0.7) * 1000;
+                    const t0 = performance.now();
+                    const step = t => {
+                        if (!card.matches(':hover')) return;
+                        const p = Math.min((t - t0) / total, 1);
+                        chat.scrollTop = p * (chat.scrollHeight - chat.clientHeight);
+                        if (p < 1) requestAnimationFrame(step);
+                    };
+                    requestAnimationFrame(step);
+                });
+                card.addEventListener('mouseleave', () => { chat.scrollTop = chat.scrollHeight; });
+                row.appendChild(card);
+            });
+            if (window.lucide) lucide.createIcons();
+        })();
     </script>
 
     <!-- ================= PAGE MISSION: SOPHIE ================= -->
