@@ -341,42 +341,166 @@ window.__pfMap=MAP;
     <!-- ================= ONGLET COMPÉTENCES ================= -->
     <main id="section-competences" class="w-full max-w-6xl mx-auto px-6 py-16 md:py-24 space-y-12">
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap');
-#geiiComp{background:#fff9e9;color:#434a24;border-radius:6px;padding:56px 48px;font-family:'Inter',sans-serif}
-#geiiComp .gx-kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#745b24}
-#geiiComp h3{font-family:'Newsreader',serif;font-weight:400;font-size:38px;line-height:1.15;margin:10px 0 14px;color:#434a24}
-#geiiComp .gx-intro{max-width:640px;font-size:15px;line-height:1.6;color:#545b34}
-#geiiComp .gx-year{margin-top:48px;border-top:1px solid rgba(67,74,36,.35);padding-top:20px}
-#geiiComp .gx-yh{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
-#geiiComp .gx-yh h3{font-size:28px;margin:0}
-#geiiComp .gx-yh span{font-family:'Newsreader',serif;font-style:italic;color:#745b24;font-size:17px}
-#geiiComp .gx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:0;margin-top:22px}
-#geiiComp .gx-comp{padding:22px 20px 24px 0;margin-right:20px;border-right:1px solid rgba(67,74,36,.2)}
-#geiiComp .gx-comp:last-child{border-right:0;margin-right:0}
-#geiiComp .gx-head{display:flex;align-items:baseline;gap:12px}
-#geiiComp .gx-code{font-size:11px;font-weight:600;letter-spacing:.14em;color:#b45309}
-#geiiComp h4{font-family:'Newsreader',serif;font-weight:500;font-size:26px;margin:0;color:#434a24}
-#geiiComp .gx-level{display:inline-block;margin-top:6px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#745b24;border-bottom:1px solid #cfaf70}
-#geiiComp .gx-lead{font-family:'Newsreader',serif;font-style:italic;font-size:16px;line-height:1.45;margin:12px 0 14px;color:#545b34}
-#geiiComp ul{list-style:none;margin:0;padding:0}
-#geiiComp li{display:flex;gap:12px;padding:9px 0;border-top:1px solid rgba(67,74,36,.15);font-size:13.5px;line-height:1.5;color:#434a24}
-#geiiComp li b{flex:0 0 62px;font-size:11px;letter-spacing:.06em;color:#745b24;font-weight:600;padding-top:2px}
-#geiiComp .gx-soft{margin-top:14px;padding-top:12px;border-top:1px solid #cfaf70;font-size:12.5px;color:#545b34}
-#geiiComp .gx-soft em{display:block;font-style:normal;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#745b24;margin-bottom:4px}
-#geiiComp .gx-t+.gx-year{margin-top:6px;border-top:0;padding-top:0}#geiiComp .gx-dom{margin-top:34px}#geiiComp .gx-tags{margin-top:14px;font-size:12px;letter-spacing:.04em;color:#745b24;border-top:1px solid #cfaf70;padding-top:10px}#geiiComp .gx-dom li b{flex:0 0 110px;letter-spacing:.02em}#geiiComp .gx-src{margin-top:36px;font-size:12px;color:#745b24;border-top:1px solid rgba(67,74,36,.35);padding-top:14px}
-@media(max-width:640px){#geiiComp{padding:36px 22px}#geiiComp .gx-comp{border-right:0;margin-right:0;padding-right:0}}
-</style>
-        <section id="geiiComp" class="animate-slide-up">
-            <div class="gx-kicker">Savoir-faire et expertise</div>
-            <h3>Compétences</h3>
-            <p class="gx-intro">Une approche pluridisciplinaire mêlant génie électrique, informatique industrielle, systèmes embarqués et pilotage de projet.</p>
-            <div class="gx-grid gx-dom"><article class="gx-comp"><div class="gx-head"><span class="gx-code">01</span><h4>Gestion de projet et communication</h4></div><p class="gx-lead">Comprendre le besoin, coordonner une équipe et vulgariser la technique.</p><ul><li><b>Analyse du besoin</b><span>Décryptage et adaptation au cahier des charges.</span></li><li><b>Pilotage</b><span>Planification (Gantt), répartition des tâches, dossiers d'ingénierie (DDC, DDF, DDV).</span></li><li><b>Vulgarisation</b><span>Rendre un système complexe accessible à tout interlocuteur.</span></li></ul><div class="gx-soft"><em>Soft skills</em>Écoute active · Sens du service · Adaptabilité · Négociation</div><div class="gx-tags">Mission SOPHIE · Kart à hélice</div></article><article class="gx-comp"><div class="gx-head"><span class="gx-code">02</span><h4>Génie électrique et embarqué</h4></div><p class="gx-lead">Conception matérielle, électronique de puissance et programmation bas niveau.</p><ul><li><b>Électronique</b><span>Schématique, routage PCB (KiCad), capteurs et conditionnement.</span></li><li><b>Microcontrôleurs</b><span>ESP32, Arduino, STM32, bus I2C / SPI / UART.</span></li><li><b>Automatisme</b><span>Automates programmables, régulation, asservissement.</span></li><li><b>Énergie</b><span>Dimensionnement batteries, conversion DC/DC, sécurité.</span></li></ul><div class="gx-tags">Domotique · Ambilight DIY</div></article><article class="gx-comp"><div class="gx-head"><span class="gx-code">03</span><h4>Informatique industrielle, IA et outils</h4></div><p class="gx-lead">Développement logiciel, automatisation intelligente et conception CAO.</p><ul><li><b>Langages</b><span>C / C++, Python, TypeScript / JS, HTML / CSS.</span></li><li><b>IA et agents</b><span>Agents autonomes (Hermes), LLM, Home Assistant.</span></li><li><b>CAO et indus</b><span>KiCad, SolidWorks, Fusion 360, MATLAB.</span></li><li><b>DevOps et web</b><span>Git / GitHub, Docker, Next.js, Tailwind CSS.</span></li></ul></article></div>
-            <div class="gx-year gx-t"><div class="gx-yh"><h3>Compétences BUT GEII</h3><span>Parcours Automatisme et informatique industrielle</span></div></div>
-            <div class="gx-year"><div class="gx-yh"><h3>1re année</h3><span>Concevoir, Vérifier</span></div><div class="gx-grid"><article class="gx-comp"><div class="gx-head"><span class="gx-code">C1</span><h4>Concevoir</h4></div><div class="gx-level">Niveau 1</div><p class="gx-lead">Définir et concevoir une solution matérielle / logicielle répondant à un besoin.</p><ul><li><b>C.1</b><span>J'identifie les fonctions demandées à la lecture du cahier des charges (architecture fonctionnelle, sans solution technique).</span></li><li><b>C.2</b><span>Je propose une solution technique pour répondre à une fonction.</span></li><li><b>C.3</b><span>J'affine une solution technique en m'appuyant sur un maquettage numérique et/ou matériel.</span></li><li><b>C.4</b><span>Je rédige un dossier de conception et de fabrication.</span></li></ul><div class="gx-soft"><em>Savoir-être</em>Créativité · Esprit d'analyse · Anticipation · Rigueur de documentation</div></article><article class="gx-comp"><div class="gx-head"><span class="gx-code">C2</span><h4>Vérifier</h4></div><div class="gx-level">Niveau 1</div><p class="gx-lead">Contrôler la conformité et le bon fonctionnement d'un système.</p><ul><li><b>V.1</b><span>J'applique, j'élabore, je rédige une procédure d'essais.</span></li><li><b>V.2</b><span>J'identifie, je corrige les non-conformités d'un prototype.</span></li></ul><div class="gx-soft"><em>Savoir-être</em>Méthodologie · Résolution de problèmes · Persévérance</div></article></div></div>
-            <div class="gx-year"><div class="gx-yh"><h3>2e année</h3><span>Concevoir, Vérifier, Maintenir, Intégrer</span></div><div class="gx-grid"><article class="gx-comp"><div class="gx-head"><span class="gx-code">C1</span><h4>Concevoir</h4></div><div class="gx-level">Niveau 2</div><p class="gx-lead">Concevoir un système en fiabilisant les solutions proposées.</p><ul><li><b>AC21.01</b><span>Proposer des solutions techniques liées à l'analyse fonctionnelle.</span></li><li><b>AC21.02</b><span>Dérisquer les solutions techniques retenues.</span></li></ul></article><article class="gx-comp"><div class="gx-head"><span class="gx-code">C2</span><h4>Vérifier</h4></div><div class="gx-level">Niveau 2</div><p class="gx-lead">Mettre en place un protocole de tests pour valider le fonctionnement d'un système.</p><ul><li><b>AC22.01</b><span>Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système.</span></li><li><b>AC22.02</b><span>Certifier le fonctionnement d'un nouvel équipement industriel.</span></li></ul></article><article class="gx-comp"><div class="gx-head"><span class="gx-code">C3</span><h4>Maintenir</h4></div><div class="gx-level">Niveau 1</div><p class="gx-lead">Intervenir sur un système pour effectuer une opération de maintenance.</p><ul><li><b>AC23.01</b><span>Exécuter l'entretien et le contrôle d'un système en respectant une procédure.</span></li><li><b>AC23.02</b><span>Exécuter une opération de maintenance (corrective, préventive, améliorative).</span></li><li><b>AC23.03</b><span>Diagnostiquer un dysfonctionnement dans un système.</span></li><li><b>AC23.04</b><span>Identifier la cause racine du dysfonctionnement.</span></li></ul></article><article class="gx-comp"><div class="gx-head"><span class="gx-code">C4</span><h4>Intégrer</h4></div><div class="gx-level">Niveau 1</div><p class="gx-lead">Procéder à une installation ou à une mise en service en suivant un protocole. Parcours Automatisme et informatique industrielle.</p><ul><li><b>AC24.01</b><span>Appliquer la procédure d'installation d'un système.</span></li><li><b>AC24.02</b><span>Exécuter la mise en service d'un système en respectant la procédure.</span></li></ul></article></div></div>
-            <p class="gx-src">Apprentissages critiques de 2e année : référentiel national du BUT GEII, parcours Automatisme et informatique industrielle (programme national 2022).</p>
+        <!-- En-tête de section -->
+        <header class="space-y-3">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-border text-xs font-mono text-purple-400 uppercase tracking-wider">
+                <i data-lucide="cpu" class="w-3.5 h-3.5"></i> Savoir-Faire &amp; Expertise
+            </span>
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white">Compétences</h2>
+            <p class="text-textMuted max-w-2xl text-sm md:text-base">
+                Une approche pluridisciplinaire mêlant génie électrique, informatique industrielle, systèmes embarqués et pilotage de projet.
+            </p>
+        </header>
+
+        <!-- Grille Bento principale -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+            <!-- Carte 1 : Gestion de Projet & Communication (6 cols) -->
+            <article class="lg:col-span-6 bg-surface border border-border p-8 rounded-3xl hover:border-emerald-400/40 transition-all duration-300 group relative overflow-hidden flex flex-col justify-between">
+                <div class="absolute -top-24 -right-24 w-48 h-48 bg-emerald-500/10 rounded-full blur-3xl group-hover:bg-emerald-500/20 transition-all"></div>
+                <div>
+                    <div class="w-12 h-12 bg-emerald-400/10 border border-emerald-400/20 rounded-2xl flex items-center justify-center mb-6 text-emerald-400 group-hover:scale-105 transition-transform">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Gestion de Projet &amp; Communication</h3>
+                    <p class="text-sm text-textMuted mb-6">Comprendre le besoin, coordonner une équipe et vulgariser la technique.</p>
+
+                    <h4 class="text-xs font-bold text-emerald-400 mb-3 uppercase tracking-widest">Savoir-Faire</h4>
+                    <ul class="space-y-2.5 text-textMuted text-sm mb-6">
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 flex-shrink-0"></span>
+                            <span><strong class="text-white/90">Analyse du besoin :</strong> Décryptage et adaptation au cahier des charges.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 flex-shrink-0"></span>
+                            <span><strong class="text-white/90">Pilotage :</strong> Planification (Gantt), répartition des tâches, dossiers d'ingénierie (DDC, DDF, DDV).</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 flex-shrink-0"></span>
+                            <span><strong class="text-white/90">Vulgarisation :</strong> Rendre un système complexe accessible à tout interlocuteur.</span>
+                        </li>
+                    </ul>
+
+                    <h4 class="text-xs font-bold text-emerald-400 mb-3 uppercase tracking-widest">Soft Skills</h4>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-textMuted">Écoute active</span>
+                        <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-textMuted">Sens du service</span>
+                        <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-textMuted">Adaptabilité</span>
+                        <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-textMuted">Négociation</span>
+                    </div>
+                </div>
+
+                <div class="pt-5 border-t border-border flex flex-wrap gap-2.5">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-purple-500/10 text-purple-300 border border-purple-500/20 rounded-full text-xs font-medium">
+                        <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> Mission SOPHIE
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-red-500/10 text-red-400 border border-red-500/20 rounded-full text-xs font-medium">
+                        <i data-lucide="zap" class="w-3.5 h-3.5"></i> Kart à hélice
+                    </span>
+                </div>
+            </article>
+
+            <!-- Carte 2 : Génie Électrique & Systèmes Embarqués (6 cols) -->
+            <article class="lg:col-span-6 bg-surface border border-border p-8 rounded-3xl hover:border-purple-400/40 transition-all duration-300 group relative overflow-hidden flex flex-col justify-between">
+                <div class="absolute -top-24 -right-24 w-48 h-48 bg-purple-500/10 rounded-full blur-3xl group-hover:bg-purple-500/20 transition-all"></div>
+                <div>
+                    <div class="w-12 h-12 bg-purple-400/10 border border-purple-400/20 rounded-2xl flex items-center justify-center mb-6 text-purple-400 group-hover:scale-105 transition-transform">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Génie Électrique &amp; Embarqué</h3>
+                    <p class="text-sm text-textMuted mb-6">Conception matérielle, électronique de puissance et programmation bas niveau.</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                            <div class="text-xs font-bold text-purple-400 uppercase tracking-wider mb-1">Électronique</div>
+                            <p class="text-xs text-textMuted">Schématique, routage PCB (KiCad), capteurs &amp; conditionnement.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                            <div class="text-xs font-bold text-purple-400 uppercase tracking-wider mb-1">Microcontrôleurs</div>
+                            <p class="text-xs text-textMuted">ESP32, Arduino, STM32, bus I2C / SPI / UART.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                            <div class="text-xs font-bold text-purple-400 uppercase tracking-wider mb-1">Automatisme</div>
+                            <p class="text-xs text-textMuted">Automates programmables, régulation, asservissement.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                            <div class="text-xs font-bold text-purple-400 uppercase tracking-wider mb-1">Énergie</div>
+                            <p class="text-xs text-textMuted">Dimensionnement batteries, conversion DC/DC, sécurité.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-5 border-t border-border flex flex-wrap gap-2.5">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-purple-500/10 text-purple-300 border border-purple-500/20 rounded-full text-xs font-medium">
+                        <i data-lucide="home" class="w-3.5 h-3.5"></i> Domotique
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-blue-500/10 text-blue-300 border border-blue-500/20 rounded-full text-xs font-medium">
+                        <i data-lucide="tv" class="w-3.5 h-3.5"></i> Ambilight DIY
+                    </span>
+                </div>
+            </article>
+
+            <!-- Carte 3 : Informatique Industrielle, IA & Logiciels (12 cols) -->
+            <article class="lg:col-span-12 bg-surface border border-border p-8 rounded-3xl hover:border-blue-400/40 transition-all duration-300 group relative overflow-hidden">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-400/10 border border-blue-400/20 rounded-2xl flex items-center justify-center text-blue-400">
+                            <i data-lucide="code-2" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Informatique Industrielle, IA &amp; Outils</h3>
+                            <p class="text-sm text-textMuted">Développement logiciel, automatisation intelligente et conception CAO.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <div class="text-xs font-bold text-blue-400 uppercase tracking-wider mb-2">Langages</div>
+                        <p class="text-xs text-textMuted leading-relaxed">C / C++, Python, TypeScript / JS, HTML / CSS</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <div class="text-xs font-bold text-blue-400 uppercase tracking-wider mb-2">IA &amp; Agents</div>
+                        <p class="text-xs text-textMuted leading-relaxed">Agents autonomes (Hermes), LLM, Home Assistant</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <div class="text-xs font-bold text-blue-400 uppercase tracking-wider mb-2">CAO &amp; Indus</div>
+                        <p class="text-xs text-textMuted leading-relaxed">KiCad, SolidWorks, Fusion 360, MATLAB</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <div class="text-xs font-bold text-blue-400 uppercase tracking-wider mb-2">DevOps &amp; Web</div>
+                        <p class="text-xs text-textMuted leading-relaxed">Git / GitHub, Docker, Next.js, Tailwind CSS</p>
+                    </div>
+                </div>
+            </article>
+
         </section>
+
+        <section id="geiiComp" class="space-y-10">
+            <header class="space-y-2">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-border text-xs font-mono text-purple-400 uppercase tracking-wider">BUT Génie électrique et informatique industrielle</span>
+                <h3 class="text-2xl md:text-3xl font-bold tracking-tight text-white">Compétences BUT GEII</h3>
+                <p class="text-textMuted text-sm md:text-base max-w-2xl">Parcours Automatisme et informatique industrielle, de la 1re à la 2e année.</p>
+            </header>
+            <div class="space-y-4"><h4 class="text-lg font-bold text-white flex items-center gap-3">1re année <span class="text-sm font-normal text-textMuted">Concevoir, Vérifier</span></h4>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6"><article class="bg-surface border border-border p-7 rounded-3xl hover:border-red-500/30 transition-all duration-300">
+<div class="flex items-center gap-3 mb-3"><span class="text-xs font-mono font-bold text-red-400">C1</span><h4 class="text-xl font-bold text-white">Concevoir</h4></div><span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-red-500/10 text-red-400 border border-red-500/20 mb-4">Niveau 1</span>
+<p class="text-sm text-textMuted mb-4">Définir et concevoir une solution matérielle / logicielle répondant à un besoin.</p><ul><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-red-400 w-16 flex-shrink-0 pt-0.5">C.1</span><span>J'identifie les fonctions demandées à la lecture du cahier des charges (architecture fonctionnelle, sans solution technique).</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-red-400 w-16 flex-shrink-0 pt-0.5">C.2</span><span>Je propose une solution technique pour répondre à une fonction.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-red-400 w-16 flex-shrink-0 pt-0.5">C.3</span><span>J'affine une solution technique en m'appuyant sur un maquettage numérique et/ou matériel.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-red-400 w-16 flex-shrink-0 pt-0.5">C.4</span><span>Je rédige un dossier de conception et de fabrication.</span></li></ul><h5 class="text-xs font-bold text-red-400 mt-6 mb-3 uppercase tracking-widest">Savoir-être</h5><div class="flex flex-wrap gap-2"><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Créativité</span><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Esprit d'analyse</span><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Anticipation</span><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Rigueur de documentation</span></div></article><article class="bg-surface border border-border p-7 rounded-3xl hover:border-orange-400/30 transition-all duration-300">
+<div class="flex items-center gap-3 mb-3"><span class="text-xs font-mono font-bold text-orange-400">C2</span><h4 class="text-xl font-bold text-white">Vérifier</h4></div><span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-orange-400/10 text-orange-400 border border-orange-400/20 mb-4">Niveau 1</span>
+<p class="text-sm text-textMuted mb-4">Contrôler la conformité et le bon fonctionnement d'un système.</p><ul><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-orange-400 w-16 flex-shrink-0 pt-0.5">V.1</span><span>J'applique, j'élabore, je rédige une procédure d'essais.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-orange-400 w-16 flex-shrink-0 pt-0.5">V.2</span><span>J'identifie, je corrige les non-conformités d'un prototype.</span></li></ul><h5 class="text-xs font-bold text-orange-400 mt-6 mb-3 uppercase tracking-widest">Savoir-être</h5><div class="flex flex-wrap gap-2"><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Méthodologie</span><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Résolution de problèmes</span><span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-medium text-textMuted">Persévérance</span></div></article></div></div>
+            <div class="space-y-4"><h4 class="text-lg font-bold text-white flex items-center gap-3">2e année <span class="text-sm font-normal text-textMuted">Concevoir, Vérifier, Maintenir, Intégrer</span></h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6"><article class="bg-surface border border-border p-7 rounded-3xl hover:border-red-500/30 transition-all duration-300">
+<div class="flex items-center gap-3 mb-3"><span class="text-xs font-mono font-bold text-red-400">C1</span><h4 class="text-xl font-bold text-white">Concevoir</h4></div><span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-red-500/10 text-red-400 border border-red-500/20 mb-4">Niveau 2</span>
+<p class="text-sm text-textMuted mb-4">Concevoir un système en fiabilisant les solutions proposées.</p><ul><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-red-400 w-16 flex-shrink-0 pt-0.5">AC21.01</span><span>Proposer des solutions techniques liées à l'analyse fonctionnelle.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-red-400 w-16 flex-shrink-0 pt-0.5">AC21.02</span><span>Dérisquer les solutions techniques retenues.</span></li></ul></article><article class="bg-surface border border-border p-7 rounded-3xl hover:border-orange-400/30 transition-all duration-300">
+<div class="flex items-center gap-3 mb-3"><span class="text-xs font-mono font-bold text-orange-400">C2</span><h4 class="text-xl font-bold text-white">Vérifier</h4></div><span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-orange-400/10 text-orange-400 border border-orange-400/20 mb-4">Niveau 2</span>
+<p class="text-sm text-textMuted mb-4">Mettre en place un protocole de tests pour valider le fonctionnement d'un système.</p><ul><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-orange-400 w-16 flex-shrink-0 pt-0.5">AC22.01</span><span>Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-orange-400 w-16 flex-shrink-0 pt-0.5">AC22.02</span><span>Certifier le fonctionnement d'un nouvel équipement industriel.</span></li></ul></article><article class="bg-surface border border-border p-7 rounded-3xl hover:border-emerald-400/30 transition-all duration-300">
+<div class="flex items-center gap-3 mb-3"><span class="text-xs font-mono font-bold text-emerald-400">C3</span><h4 class="text-xl font-bold text-white">Maintenir</h4></div><span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-400/10 text-emerald-400 border border-emerald-400/20 mb-4">Niveau 1</span>
+<p class="text-sm text-textMuted mb-4">Intervenir sur un système pour effectuer une opération de maintenance.</p><ul><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-emerald-400 w-16 flex-shrink-0 pt-0.5">AC23.01</span><span>Exécuter l'entretien et le contrôle d'un système en respectant une procédure.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-emerald-400 w-16 flex-shrink-0 pt-0.5">AC23.02</span><span>Exécuter une opération de maintenance (corrective, préventive, améliorative).</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-emerald-400 w-16 flex-shrink-0 pt-0.5">AC23.03</span><span>Diagnostiquer un dysfonctionnement dans un système.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-emerald-400 w-16 flex-shrink-0 pt-0.5">AC23.04</span><span>Identifier la cause racine du dysfonctionnement.</span></li></ul></article><article class="bg-surface border border-border p-7 rounded-3xl hover:border-purple-400/30 transition-all duration-300">
+<div class="flex items-center gap-3 mb-3"><span class="text-xs font-mono font-bold text-purple-400">C4</span><h4 class="text-xl font-bold text-white">Intégrer</h4></div><span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-purple-400/10 text-purple-400 border border-purple-400/20 mb-4">Niveau 1</span>
+<p class="text-sm text-textMuted mb-4">Procéder à une installation ou à une mise en service en suivant un protocole. Parcours Automatisme et informatique industrielle.</p><ul><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-purple-400 w-16 flex-shrink-0 pt-0.5">AC24.01</span><span>Appliquer la procédure d'installation d'un système.</span></li><li class="flex items-start gap-3 py-2.5 border-t border-white/5 text-sm text-textMuted"><span class="text-xs font-mono font-bold text-purple-400 w-16 flex-shrink-0 pt-0.5">AC24.02</span><span>Exécuter la mise en service d'un système en respectant la procédure.</span></li></ul></article></div></div>
+            <p class="text-xs text-textMuted">Apprentissages critiques de 2e année : référentiel national du BUT GEII, parcours Automatisme et informatique industrielle (programme national 2022).</p>
+        </section>
+
 
     </main>
 
@@ -389,11 +513,22 @@ window.__pfMap=MAP;
         <section id="work" class="space-y-8 animate-slide-up" style="animation-delay: 0.1s;">
 
             <!-- Filtres de projets -->
-            <div class="flex flex-wrap items-center justify-center gap-4 mb-8">
-                <button onclick="filterProjects('school', this)" class="project-filter-btn px-6 py-2 rounded-full border border-white/10 bg-transparent text-textMuted font-medium hover:text-white hover:border-white/20 transition-all text-sm">École</button>
-                <button onclick="filterProjects('all', this)" class="project-filter-btn active px-6 py-2 rounded-full border border-white/20 bg-white/10 text-white font-medium hover:bg-white/20 transition-all text-sm">Tous</button>
-                <button onclick="filterProjects('perso', this)" class="project-filter-btn px-6 py-2 rounded-full border border-white/10 bg-transparent text-textMuted font-medium hover:text-white hover:border-white/20 transition-all text-sm">Perso</button>
-                <button onclick="filterProjects('entrepreneuriat', this)" class="project-filter-btn px-6 py-2 rounded-full border border-white/10 bg-transparent text-textMuted font-medium hover:text-white hover:border-white/20 transition-all text-sm">Entrepreneuriat</button>
+            <style>
+            .pf-bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px 34px;margin-bottom:34px;border-bottom:1px solid rgba(255,255,255,.1)}
+            .project-filter-btn{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 2px 12px;color:#8b8b95;font-size:15px;font-weight:500;letter-spacing:.01em;transition:color .2s,border-color .2s;cursor:pointer}
+            .project-filter-btn:hover{color:#fff}
+            .project-filter-btn.active{color:#fff;border-bottom-color:#fff}
+            .pf-count{font-size:11px;margin-left:6px;color:#6b6b75;font-weight:500;vertical-align:top}
+            .project-filter-btn.active .pf-count{color:#a5a5b0}
+            .pf-flat{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pf-flat>div:not(.project-item){display:contents!important}.pf-flat .project-item{grid-column:span 1!important}
+            .pf-sep{align-self:center;width:1px;height:14px;background:rgba(255,255,255,.14)}
+            </style>
+            <div class="pf-bar" role="tablist" aria-label="Filtrer les projets">
+                <button onclick="filterProjects('all', this)" class="project-filter-btn active" data-filter="all"><span>Tous</span><sup class="pf-count" data-count="all"></sup></button>
+                <span class="pf-sep"></span>
+                <button onclick="filterProjects('school', this)" class="project-filter-btn" data-filter="school"><span>École</span><sup class="pf-count" data-count="school"></sup></button>
+                <button onclick="filterProjects('perso', this)" class="project-filter-btn" data-filter="perso"><span>Perso</span><sup class="pf-count" data-count="perso"></sup></button>
+                <button onclick="filterProjects('entrepreneuriat', this)" class="project-filter-btn" data-filter="entrepreneuriat"><span>Entrepreneuriat</span><sup class="pf-count" data-count="entrepreneuriat"></sup></button>
             </div>
 
             <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[400px]">
@@ -883,10 +1018,34 @@ window.__pfMap=MAP;
                 .au2-seq-vis{min-height:280px}
                 .au2-wrap,.au2-hero-in,.au2-pano-in,.au2-cta-in,.au2-table-wrap,.au2-faq-grid{padding-left:20px;padding-right:20px}
             }
-        </style>
+        
+            .au2-darkpres{background:#050505;color:#EDEDED;font-family:'Inter',Arial,sans-serif}
+            .au2-darkpres .au2-serif,.au2-darkpres .au2-step-num,.au2-darkpres .au2-step-t,.au2-darkpres .au2-vis-t,.au2-darkpres .au2-rail-name,.au2-darkpres .au2-sec-num,.au2-darkpres .au2-sub{font-family:'Inter',Arial,sans-serif}
+            .au2-darkpres .au2-title,.au2-darkpres .au2-h2,.au2-darkpres .au2-step-t,.au2-darkpres .au2-vis-t,.au2-darkpres .au2-rail-name{font-weight:700;color:#fff}
+            .au2-darkpres .au2-kicker{color:#34d399}
+            .au2-darkpres .au2-sub,.au2-darkpres .au2-desc,.au2-darkpres .au2-step-d,.au2-darkpres .au2-vis-d,.au2-darkpres .au2-rail-txt,.au2-darkpres .au2-check p,.au2-darkpres .au2-note{color:#A1A1AA}
+            .au2-darkpres .au2-pres-head,.au2-darkpres .au2-sec{border-bottom:0}
+            .au2-darkpres .au2-meta{gap:8px}
+            .au2-darkpres .au2-meta span{padding:5px 14px;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:rgba(255,255,255,.05);color:#A1A1AA}
+            .au2-darkpres .au2-meta span:first-child{padding-left:14px;border:1px solid rgba(255,255,255,.1)}
+            .au2-darkpres .au2-sec-num{color:#34d399;font-weight:700}
+            .au2-darkpres .au2-flow{gap:16px}
+            .au2-darkpres .au2-step{background:#121212;border:1px solid #2A2A2A;border-radius:24px;padding:24px 24px 20px}
+            .au2-darkpres .au2-step:hover{border-color:rgba(52,211,153,.4)}
+            .au2-darkpres .au2-step-num{color:#34d399;font-size:13px;font-family:ui-monospace,monospace;font-weight:700;margin-bottom:12px}
+            .au2-darkpres .au2-arrow{color:#34d399;top:24px;right:20px}
+            .au2-darkpres .au2-rail{background:#121212;border:1px solid rgba(52,211,153,.3);border-radius:24px}
+            .au2-darkpres .au2-rail::before{display:none}
+            .au2-darkpres .au2-vis{background:#121212;border:1px solid #2A2A2A;border-radius:24px}
+            .au2-darkpres .au2-vis img{border-bottom:1px solid #2A2A2A}
+            .au2-darkpres .au2-checks{border-top:0;display:grid;gap:12px}
+            .au2-darkpres .au2-check{background:#121212;border:1px solid #2A2A2A;border-radius:16px;padding:16px 20px}
+            .au2-darkpres .au2-tick{color:#34d399}
+</style>
         <div class="au2-bleed">
             <div class="au2-site">
                 <!-- ============ PRESENTATION ============ -->
+<div class="au2-darkpres">
                 <div class="au2-pres-head">
                     <div class="au2-wrap">
                         <div class="au2-label au2-kicker">Projet entrepreneurial — depuis 10/2026</div>
@@ -992,7 +1151,8 @@ window.__pfMap=MAP;
                         <p class="au2-note">Le site est en cours de développement : le catalogue visible contient des biens de démonstration, étiquetés comme tels, en attendant des annonces à source et droits établis. Lien vers le site non communiqué pour le moment.</p>
                     </div>
                 </div>
-                <!-- ============ REPLIQUE DE L'ACCUEIL ============ -->
+                </div>
+<!-- ============ REPLIQUE DE L'ACCUEIL ============ -->
                 <div class="au2-frame">
                     <div class="au2-scroll" id="au2Scroll">
                         <div class="au2-nav" id="au2Nav">
@@ -3086,24 +3246,26 @@ window.__pfMap=MAP;
 
         // ================= FILTER PROJECTS =================
         function filterProjects(category, btnElement) {
-            const btns = document.querySelectorAll('.project-filter-btn');
-            btns.forEach(btn => {
-                btn.classList.remove('bg-white/10', 'text-white', 'border-white/20');
-                btn.classList.add('bg-transparent', 'text-textMuted', 'border-white/10');
+            const grid = document.getElementById('projects-grid');
+            if (grid) grid.classList.toggle('pf-flat', category === 'perso');
+            document.querySelectorAll('.project-filter-btn').forEach(btn => btn.classList.remove('active'));
+            if (btnElement) btnElement.classList.add('active');
+            document.querySelectorAll('.project-item').forEach(project => {
+                project.style.display = (category === 'all' || project.getAttribute('data-category') === category) ? 'block' : 'none';
             });
-            
-            btnElement.classList.remove('bg-transparent', 'text-textMuted', 'border-white/10');
-            btnElement.classList.add('bg-white/10', 'text-white', 'border-white/20');
-
-            const projects = document.querySelectorAll('.project-item');
-            projects.forEach(project => {
-                if (category === 'all' || project.getAttribute('data-category') === category) {
-                    project.style.display = 'block';
-                } else {
-                    project.style.display = 'none';
-                }
+            document.querySelectorAll('#projects-grid > div:not(.project-item)').forEach(w => {
+                const any = [...w.querySelectorAll('.project-item')].some(p => p.style.display !== 'none');
+                w.style.display = any ? '' : 'none';
             });
         }
+        function updateFilterCounts() {
+            const items = document.querySelectorAll('.project-item');
+            document.querySelectorAll('.pf-count').forEach(el => {
+                const k = el.getAttribute('data-count');
+                el.textContent = k === 'all' ? items.length : [...items].filter(p => p.getAttribute('data-category') === k).length;
+            });
+        }
+        document.addEventListener('DOMContentLoaded', updateFilterCounts);
 
         document.addEventListener('DOMContentLoaded', () => {
             // Force always returning to home page (accueil) on reload or direct link
